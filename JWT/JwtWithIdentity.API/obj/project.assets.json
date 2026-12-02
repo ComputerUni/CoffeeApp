@@ -5135,11 +5135,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\JwtWithIdentity.API.csproj",
+      "projectUniqueName": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\JwtWithIdentity.API.csproj",
       "projectName": "JwtWithIdentity.API",
-      "projectPath": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\JwtWithIdentity.API.csproj",
+      "projectPath": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\JwtWithIdentity.API.csproj",
       "packagesPath": "C:\\Users\\BURHAN\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\obj\\",
+      "outputPath": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

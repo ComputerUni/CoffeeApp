@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "PYMI/j2jFGc=",
+  "dgSpecHash": "cJ3wym4r3HM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\JwtWithIdentity.API.csproj",
+  "projectFilePath": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\JwtWithIdentity.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\BURHAN\\.nuget\\packages\\azure.core\\1.41.0\\azure.core.1.41.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\azure.identity\\1.12.1\\azure.identity.1.12.1.nupkg.sha512",
