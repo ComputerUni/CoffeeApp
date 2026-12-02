@@ -1,0 +1,32 @@
+﻿@model List<ResultCategoryDto>
+
+@{
+    ViewData["Title"] = "Kategoriler";
+}
+
+<div class="d-flex justify-content-center mt-4">
+    <div class="card shadow-sm" style="width: 100%; max-width: 520px; border-radius: 12px; overflow: hidden;">
+        <div class="card-header d-flex align-items-center gap-2 bg-white border-bottom">
+            <i class="bi bi-tag text-primary fs-5"></i>
+            <h5 class="mb-0 fw-medium">Kategoriler</h5>
+        </div>
+        <table class="table table-hover mb-0">
+            <thead class="table-light">
+                <tr>
+                    <th class="text-uppercase text-muted small ps-4" style="letter-spacing:.04em">Kategori adı</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td class="ps-4 py-3">
+                            <i class="bi bi-folder text-secondary me-2"></i>
+                            @item.Name
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

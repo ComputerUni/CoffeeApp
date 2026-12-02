@@ -1,0 +1,341 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.api\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.api\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.api\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.web\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.web\\services\\users\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.web\\services\\users\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.web\\services\\tokens\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.web\\services\\tokens\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.web\\options\\apioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.web\\handlers\\jwttokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.api\\options\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:options\\jwtoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.api\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\jwt\\jwtwithidentity.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 629,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Entities\\Product.cs",
+              "RelativeToolTip": "Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:08:08.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:56:57.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RolesController.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:51:51.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Services\\Users\\UserService.cs",
+              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Services\\Users\\UserService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Services\\Users\\UserService.cs",
+              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Services\\Users\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:51:32.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Services\\Users\\IUserService.cs",
+              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Services\\Users\\IUserService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Services\\Users\\IUserService.cs",
+              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Services\\Users\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:51:31.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Services\\Tokens\\ITokenService.cs",
+              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Services\\Tokens\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Services\\Tokens\\ITokenService.cs",
+              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Services\\Tokens\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:51:24.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Services\\Tokens\\TokenService.cs",
+              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Services\\Tokens\\TokenService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Services\\Tokens\\TokenService.cs",
+              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Services\\Tokens\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:51:12.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:51:08.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiOptions.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Options\\ApiOptions.cs",
+              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Options\\ApiOptions.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Options\\ApiOptions.cs",
+              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Options\\ApiOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:51:06.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JwtTokenHandler.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Handlers\\JwtTokenHandler.cs",
+              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Handlers\\JwtTokenHandler.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Handlers\\JwtTokenHandler.cs",
+              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Handlers\\JwtTokenHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:50:55.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "JwtOptions.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Options\\JwtOptions.cs",
+              "RelativeDocumentMoniker": "Options\\JwtOptions.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Options\\JwtOptions.cs",
+              "RelativeToolTip": "Options\\JwtOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:50:44.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Services\\IJwtService.cs",
+              "RelativeDocumentMoniker": "Services\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Services\\IJwtService.cs",
+              "RelativeToolTip": "Services\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:50:43.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Services\\JwtService.cs",
+              "RelativeToolTip": "Services\\JwtService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:50:33.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:42:06.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T18:09:50.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.Web\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T07:02:13.051Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 629,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\JWT\\JwtWithIdentity.API\\Entities\\Category.cs",
+              "RelativeToolTip": "Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:09:02.537Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 629,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

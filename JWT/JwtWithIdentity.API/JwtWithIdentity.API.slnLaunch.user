@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Yeni Profil",
+    "Projects": [
+      {
+        "Path": "..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "JwtWithIdentity.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

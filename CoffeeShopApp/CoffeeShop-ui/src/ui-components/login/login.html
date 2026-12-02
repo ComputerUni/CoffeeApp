@@ -1,0 +1,36 @@
+<h1>Giriş Yap</h1>
+
+<div class="container mt-4">
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <form (submit)="login()" class="border p-4 rounded mt-4">
+        @if (errorMessage) {
+          <span class="mt-3 text-danger">{{errorMessage}}</span>
+        }
+        <div class="mt-3">
+          <label>Kullanıcı Adı veya Email</label>
+          <input
+            type="text"
+            name="userNameOrEmail"
+            class="form-control mb-3"
+            [(ngModel)]="userLogin.userNameOrEmail"
+            required
+          />
+        </div>
+        <div class="mt-3">
+          <label>Şifre</label>
+          <input
+            type="password"
+            name="password"
+            class="form-control mb-3"
+            [(ngModel)]="userLogin.password"
+            required
+          />
+        </div>
+        <div class="mt-3">
+          <button class="btn btn-outline-secondary">Giriş Yap</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
