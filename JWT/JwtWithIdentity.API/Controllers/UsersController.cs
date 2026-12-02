@@ -2,7 +2,7 @@
 using JwtWithIdentity.API.DTOs.UserDtos;
 using JwtWithIdentity.API.Entities;
 using JwtWithIdentity.API.Options;
-using JwtWithIdentity.API.Services;
+using JwtWithIdentity.API.Services.JwtServices;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Identity;

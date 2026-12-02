@@ -1,6 +1,6 @@
 ﻿using JwtWithIdentity.API.Entities;
 
-namespace JwtWithIdentity.API.Services
+namespace JwtWithIdentity.API.Services.JwtServices
 {
     public interface IJwtService
     {

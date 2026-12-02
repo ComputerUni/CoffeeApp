@@ -7,7 +7,7 @@ using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using System.Text;
 
-namespace JwtWithIdentity.API.Services
+namespace JwtWithIdentity.API.Services.JwtServices
 {
     public class JwtService : IJwtService
     {
