@@ -1,5 +1,8 @@
 ﻿using AutoMapper;
 using JwtWithIdentity.API.DTOs.AboutDtos;
+using JwtWithIdentity.API.DTOs.BannerDtos;
+using JwtWithIdentity.API.DTOs.ContactDtos;
+using JwtWithIdentity.API.DTOs.ContactInfoDtos;
 using JwtWithIdentity.API.Entities;
 
 namespace JwtWithIdentity.API.Mappings
@@ -11,6 +14,18 @@ namespace JwtWithIdentity.API.Mappings
             CreateMap<About, ResultAboutDto>();
             CreateMap<About, CreateAboutDto>().ReverseMap();
             CreateMap<About, UpdateAboutDto>().ReverseMap();
+
+            CreateMap<Banner, ResultBannerDto>();
+            CreateMap<Banner, CreateBannerDto>().ReverseMap();
+            CreateMap<Banner, UpdateBannerDto>().ReverseMap();
+
+            CreateMap<Contact, ResultContactDto>();
+            CreateMap<Contact, CreateContactDto>().ReverseMap();
+            CreateMap<Contact, UpdateContactDto>().ReverseMap();
+
+            CreateMap<ContactInfo, ResultContactInfoDto>();
+            CreateMap<ContactInfo, CreateContactInfoDto>().ReverseMap();
+            CreateMap<ContactInfo, UpdateContactInfoDto>().ReverseMap();
         }
     }
 }

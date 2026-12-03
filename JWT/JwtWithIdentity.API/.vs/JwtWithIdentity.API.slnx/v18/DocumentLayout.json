@@ -1,29 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.web\\services\\categories\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.web\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.web\\handlers\\jwttokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.web\\options\\apioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.web\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A4483557-0EFB-42AF-A7DF-C6CF31A8DE40}|..\\JwtWithIdentity.Web\\JwtWithIdentity.Web.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.web\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -31,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 629,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -48,97 +26,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Controllers\\CategoryController.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T19:54:02.479Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "JwtTokenHandler.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Handlers\\JwtTokenHandler.cs",
-              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Handlers\\JwtTokenHandler.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Handlers\\JwtTokenHandler.cs",
-              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Handlers\\JwtTokenHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T19:52:17.77Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Program.cs",
-              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Program.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Program.cs",
-              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Program.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAYwEQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T19:52:11.952Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ApiOptions.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Options\\ApiOptions.cs",
-              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Options\\ApiOptions.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Options\\ApiOptions.cs",
-              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Options\\ApiOptions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T19:52:08.044Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Views\\Category\\Index.cshtml",
-              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Views\\Category\\Index.cshtml",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Views\\Category\\Index.cshtml",
-              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Views\\Category\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-02T19:51:58.7Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CategoryService.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Services\\Categories\\CategoryService.cs",
-              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Services\\Categories\\CategoryService.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Services\\Categories\\CategoryService.cs",
-              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Services\\Categories\\CategoryService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T19:51:47.239Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "..\\JwtWithIdentity.Web\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.Web\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "..\\JwtWithIdentity.Web\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T19:51:29.77Z",
-              "EditorCaption": ""
             }
           ]
         },
