@@ -1,0 +1,14 @@
+﻿using JwtWithIdentity.API.DTOs.ProductDtos;
+using JwtWithIdentity.API.DTOs.ReservationDtos;
+
+namespace JwtWithIdentity.API.Services.ReservationServices
+{
+    public interface IReservationService
+    {
+        Task<List<ResultReservationDto>> GetAllAsync();
+        Task<UpdateReservationDto> GetByIdAsync(int id);
+        Task CreateAsync(CreateReservationDto dto);
+        Task UpdateAsync(UpdateReservationDto dto);
+        Task DeleteAsync(int id);
+    }
+}

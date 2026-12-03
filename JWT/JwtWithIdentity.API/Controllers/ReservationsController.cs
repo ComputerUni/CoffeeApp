@@ -1,0 +1,57 @@
+﻿using JwtWithIdentity.API.DTOs.ReservationDtos;
+using JwtWithIdentity.API.Services.ReservationServices;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+
+namespace JwtWithIdentity.API.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class ReservationsController(IReservationService _service) : ControllerBase
+    {
+        [HttpGet]
+        public async Task<IActionResult> ReservationList()
+        {
+            var reservations = await _service.GetAllAsync();
+            return Ok(reservations);
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> Create(CreateReservationDto dto)
+        {
+            await _service.CreateAsync(dto);
+            return Ok("Rezervasyon bilgisi başarıyla oluşturuldu.");
+        }
+
+        [HttpPut]
+        public async Task<IActionResult> Update(UpdateReservationDto dto)
+        {
+            await _service.UpdateAsync(dto);
+            return Ok("Rezervasyon bilgisi başarıyla güncellendi.");
+        }
+
+        [HttpGet("{id}")]
+        public async Task<IActionResult> GetById(int id)
+        {
+            var reservation = await _service.GetByIdAsync(id);
+            if (reservation == null)
+            {
+                return BadRequest("Rezervasyon bilgisi bulunamadı.");
+            }
+            return Ok(reservation);
+        }
+
+        [HttpDelete("{id}")]
+        public async Task<IActionResult> Delete(int id)
+        {
+            var reservation = await _service.GetByIdAsync(id);
+            if (reservation == null)
+            {
+                return BadRequest("Rezervasyon bilgisi bulunamadı.");
+            }
+
+            await _service.DeleteAsync(reservation.Id);
+            return NoContent();
+        }
+    }
+}

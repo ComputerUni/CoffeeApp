@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("JwtWithIdentity.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba4588bc4f19112220212f64428de1346c8d523c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd9855675a9df910e31a6da90713afb5653fea41")]
 [assembly: System.Reflection.AssemblyProductAttribute("JwtWithIdentity.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("JwtWithIdentity.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
