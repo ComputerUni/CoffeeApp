@@ -3,9 +3,29 @@ using JwtWithIdentity.API.Entities;
 using JwtWithIdentity.API.Mappings;
 using JwtWithIdentity.API.Options;
 using JwtWithIdentity.API.Repositories.Abouts;
+using JwtWithIdentity.API.Repositories.Banners;
+using JwtWithIdentity.API.Repositories.Categories;
+using JwtWithIdentity.API.Repositories.ContactInfos;
+using JwtWithIdentity.API.Repositories.Contacts;
 using JwtWithIdentity.API.Repositories.GenericRepositories;
+using JwtWithIdentity.API.Repositories.Products;
+using JwtWithIdentity.API.Repositories.Reservations;
+using JwtWithIdentity.API.Repositories.Services;
+using JwtWithIdentity.API.Repositories.SpecialOffers;
+using JwtWithIdentity.API.Repositories.Subscribers;
+using JwtWithIdentity.API.Repositories.Testimonials;
 using JwtWithIdentity.API.Services.AboutServices;
+using JwtWithIdentity.API.Services.BannerServices;
+using JwtWithIdentity.API.Services.CategoryServices;
+using JwtWithIdentity.API.Services.ContactInfoServices;
+using JwtWithIdentity.API.Services.ContactServices;
 using JwtWithIdentity.API.Services.JwtServices;
+using JwtWithIdentity.API.Services.ProductServices;
+using JwtWithIdentity.API.Services.ReservationServices;
+using JwtWithIdentity.API.Services.ServiceServices;
+using JwtWithIdentity.API.Services.SpecialOfferServices;
+using JwtWithIdentity.API.Services.SubscriberServices;
+using JwtWithIdentity.API.Services.TestimonialServices;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
@@ -19,13 +39,34 @@ namespace JwtWithIdentity.API.Extensions
         public static void AddRepositoryServices(this IServiceCollection services)
         {
             services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
+
             services.AddScoped<IAboutRepository, AboutRepository>();
+            services.AddScoped<IBannerRepository, BannerRepository>();
+            services.AddScoped<ICategoryRepository, CategoryRepository>();
+            services.AddScoped<IContactRepository, ContactRepository>();
+            services.AddScoped<IContactInfoRepository, ContactInfoRepository>();
+            services.AddScoped<IProductRepository, ProductRepository>();
+            services.AddScoped<IReservationRepository, ReservationRepository>();
+            services.AddScoped<IServiceRepository, ServiceRepository>();
+            services.AddScoped<ISpecialOfferRepository, SpecialOfferRepository>();
+            services.AddScoped<ISubscriberRepository, SubscriberRepository>();
+            services.AddScoped<ITestimonialRepository, TestimonialRepository>();
         }
 
         public static void AddApplicationServices(this IServiceCollection services)
         {
             services.AddAutoMapper(cfg => { }, typeof(MappingProfile).Assembly);
             services.AddScoped<IAboutService, AboutService>();
+            services.AddScoped<IBannerService, BannerService>();
+            services.AddScoped<ICategoryService, CategoryService>();
+            services.AddScoped<IContactService, ContactService>();
+            services.AddScoped<IContactInfoService, ContactInfoService>();
+            services.AddScoped<IProductService, ProductService>();
+            services.AddScoped<IReservationService, ReservationService>();
+            services.AddScoped<IServiceService, ServiceService>();
+            services.AddScoped<ISpecialOfferService, SpecialOfferService>();
+            services.AddScoped<ISubscriberService, SubscriberService>();
+            services.AddScoped<ITestimonialService, TestimonialService>();
             services.AddScoped<IJwtService, JwtService>();
         }
 

@@ -1,10 +1,15 @@
 ﻿using AutoMapper;
 using JwtWithIdentity.API.DTOs.AboutDtos;
 using JwtWithIdentity.API.DTOs.BannerDtos;
+using JwtWithIdentity.API.DTOs.CategoryDtos;
 using JwtWithIdentity.API.DTOs.ContactDtos;
 using JwtWithIdentity.API.DTOs.ContactInfoDtos;
 using JwtWithIdentity.API.DTOs.ProductDtos;
 using JwtWithIdentity.API.DTOs.ReservationDtos;
+using JwtWithIdentity.API.DTOs.ServiceDtos;
+using JwtWithIdentity.API.DTOs.SpecialOfferDtos;
+using JwtWithIdentity.API.DTOs.SubscriberDtos;
+using JwtWithIdentity.API.DTOs.TestimonialDtos;
 using JwtWithIdentity.API.Entities;
 
 namespace JwtWithIdentity.API.Mappings
@@ -13,6 +18,10 @@ namespace JwtWithIdentity.API.Mappings
     {
         public MappingProfile()
         {
+            CreateMap<Category, ResultCategoryDto>();
+            CreateMap<Category, CreateCategoryDto>().ReverseMap();
+            CreateMap<Category, UpdateCategoryDto>().ReverseMap();
+
             CreateMap<About, ResultAboutDto>();
             CreateMap<About, CreateAboutDto>().ReverseMap();
             CreateMap<About, UpdateAboutDto>().ReverseMap();
@@ -37,6 +46,21 @@ namespace JwtWithIdentity.API.Mappings
             CreateMap<Reservation, ResultReservationDto>();
             CreateMap<Reservation, CreateReservationDto>().ReverseMap();
             CreateMap<Reservation, UpdateReservationDto>().ReverseMap();
+
+            CreateMap<Service, ResultServiceDto>();
+            CreateMap<Service, CreateServiceDto>().ReverseMap();
+            CreateMap<Service, UpdateServiceDto>().ReverseMap();
+
+            CreateMap<SpecialOffer, ResultSpecialOfferDto>();
+            CreateMap<SpecialOffer, CreateSpecialOfferDto>().ReverseMap();
+            CreateMap<SpecialOffer, UpdateSpecialOfferDto>().ReverseMap();
+
+            CreateMap<Testimonial, ResultTestimonialDto>();
+            CreateMap<Testimonial, CreateTestimonialDto>().ReverseMap();
+            CreateMap<Testimonial, UpdateTestimonialDto>().ReverseMap();
+
+            CreateMap<Subscriber, ResultSubscriberDto>();
+            CreateMap<Subscriber, CreateSubscriberDto>().ReverseMap();
         }
     }
 }

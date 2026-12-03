@@ -1,6 +1,7 @@
 ﻿using JwtWithIdentity.API.Context;
 using JwtWithIdentity.API.DTOs.CategoryDtos;
 using JwtWithIdentity.API.Entities;
+using JwtWithIdentity.API.Services.CategoryServices;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -11,55 +12,54 @@ namespace JwtWithIdentity.API.Controllers
     [Route("api/[controller]")]
     [ApiController]
     [Authorize]
-    public class CategoriesController(AppDbContext _context) : ControllerBase
+    public class CategoriesController(ICategoryService _service) : ControllerBase
     {
         [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> GetCategories()
         {
-            var categories = await _context.Categories.ToListAsync();
+            var categories = await _service.GetAllAsync();
             return Ok(categories);
         }
 
         [HttpPost]
         public async Task<IActionResult> Create(CreateCategoryDto category)
         {
-            _context.Categories.Add(new Category { Name = category.Name });
-            await _context.SaveChangesAsync();
-            return Created();
+            await _service.CreateAsync(category);
+            return Ok("Kategori başarıyla oluşturuldu.");
         }
 
         [HttpPut]
         public async Task<IActionResult> Update(UpdateCategoryDto category)
         {
-            _context.Categories.Update(new Category { Id = category.Id, Name = category.Name });
-            await _context.SaveChangesAsync();
-            return NoContent();
+            await _service.UpdateAsync(category);
+            return Ok("Kategori başarıyla güncellendi.");
         }
 
         [HttpGet("{id}")]
         public async Task<IActionResult> GetById(int id)
         {
-            var category = await _context.Categories.FindAsync(id);
+            var category = await _service.GetByIdAsync(id);
+
             if(category == null)
             {
                 return BadRequest("Kategori Bulunamadı");
             }
+
             return Ok(category);
         }
 
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {
-            var category = await _context.Categories.FindAsync(id);
+            var category = await _service.GetByIdAsync(id);
+
             if(category == null)
             {
                 return BadRequest("Kategori Bulunamadı.");
             }
 
-            _context.Categories.Remove(category);
-            await _context.SaveChangesAsync();
-            return NoContent();
+            return Ok("Kategori başarıyla silindi.");
         }
 
 
