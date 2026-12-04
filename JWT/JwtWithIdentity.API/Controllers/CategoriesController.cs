@@ -59,6 +59,8 @@ namespace JwtWithIdentity.API.Controllers
                 return BadRequest("Kategori Bulunamadı.");
             }
 
+            await _service.DeleteAsync(category.Id);
+
             return Ok("Kategori başarıyla silindi.");
         }
 

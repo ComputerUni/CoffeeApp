@@ -319,3 +319,6 @@ C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\obj\Debug\net8.0\refin
 C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\obj\Debug\net8.0\JwtWithIdentity.API.pdb
 C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\obj\Debug\net8.0\JwtWithIdentity.API.genruntimeconfig.cache
 C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\obj\Debug\net8.0\ref\JwtWithIdentity.API.dll
+C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\AutoMapper.dll
+C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll

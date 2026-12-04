@@ -1,1 +1,223 @@
-/* You can add global styles to this file, and also import other style files */
+@import '@ngxpert/hot-toast/styles';
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  background-color: #F8F6F3;
+  color: #2C1E1A;
+  -webkit-font-smoothing: antialiased;
+}
+
+.koppee-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid rgba(51, 33, 29, 0.08);
+  box-shadow: 0 4px 20px rgba(51, 33, 29, 0.04);
+  overflow: hidden;
+}
+
+.koppee-table thead th {
+  background-color: #FAF7F2;
+  color: #7A6A63;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-top: none;
+  border-bottom: 1px solid #EFEAE2;
+  padding: 14px 20px;
+}
+
+.koppee-table tbody td {
+  padding: 16px 20px;
+  vertical-align: middle;
+  border-bottom: 1px solid #F4EFE8;
+  font-size: 0.925rem;
+}
+
+.koppee-table tbody tr:hover {
+  background-color: #FCFBF9;
+}
+
+.btn-koppee-primary {
+  background-color: #DA9F5B;
+  color: #FFFFFF !important;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(218, 159, 91, 0.35);
+}
+
+.btn-koppee-primary:hover {
+  background-color: #c88d49;
+  transform: translateY(-1px);
+}
+
+.btn-soft-warning {
+  background-color: rgba(218, 159, 91, 0.14);
+  color: #B67B35 !important;
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.btn-soft-warning:hover {
+  background-color: #DA9F5B;
+  color: #FFFFFF !important;
+}
+
+.btn-soft-danger {
+  background-color: rgba(220, 53, 69, 0.1);
+  color: #C82333 !important;
+  font-weight: 600;
+  font-size: 0.82rem;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.btn-soft-danger:hover {
+  background-color: #DC3545;
+  color: #FFFFFF !important;
+}
+
+.koppee-sidebar {
+  width: 270px;
+  min-height: 100vh;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background: linear-gradient(180deg, #2B1B18 0%, #1F1311 100%);
+  flex-shrink: 0;
+  box-shadow: 4px 0 24px rgba(31, 19, 17, 0.08);
+}
+
+.sidebar-section-title {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: rgba(255, 251, 242, 0.42);
+  padding: 16px 14px 6px 14px;
+  margin-top: 4px;
+}
+
+.koppee-nav-link {
+  display: flex;
+  align-items: center;
+  padding: 10px 14px;
+  margin-bottom: 4px;
+  border-radius: 10px;
+  color: rgba(255, 251, 242, 0.78) !important;
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.koppee-nav-link i {
+  width: 22px;
+  font-size: 0.95rem;
+  color: #DA9F5B;
+  opacity: 0.85;
+  transition: all 0.2s ease;
+}
+
+.koppee-nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #FFFFFF !important;
+  transform: translateX(3px);
+}
+
+.koppee-nav-link.active {
+  background: linear-gradient(90deg, rgba(218, 159, 91, 0.22) 0%, rgba(218, 159, 91, 0.08) 100%);
+  color: #FFFFFF !important;
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 #DA9F5B;
+}
+
+.koppee-nav-link.active i {
+  opacity: 1;
+}
+
+.koppee-form-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #4A3833;
+  margin-bottom: 6px;
+}
+
+.koppee-input {
+  border-radius: 10px !important;
+  border: 1.5px solid #E6DFD5 !important;
+  padding: 10px 14px !important;
+  font-size: 0.9rem !important;
+  background-color: #FDFCFB !important;
+  transition: all 0.2s ease !important;
+}
+
+.koppee-input:focus {
+  background-color: #FFFFFF !important;
+  border-color: #DA9F5B !important;
+  box-shadow: 0 0 0 3px rgba(218, 159, 91, 0.18) !important;
+}
+
+a.btn-koppee-primary,
+button.btn-koppee-primary {
+  background-color: #DA9F5B !important;
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+  font-size: 0.85rem !important;
+  padding: 9px 18px !important;
+  border-radius: 10px !important;
+  border: none !important;
+  box-shadow: 0 3px 10px rgba(218, 159, 91, 0.32) !important;
+}
+
+a.btn-soft-warning,
+button.btn-soft-warning {
+  background-color: rgba(218, 159, 91, 0.18) !important;
+  color: #9A6322 !important;
+  font-weight: 600 !important;
+  font-size: 0.82rem !important;
+  padding: 6px 14px !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(218, 159, 91, 0.3) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  transition: all 0.18s ease !important;
+}
+
+a.btn-soft-warning:hover,
+button.btn-soft-warning:hover {
+  background-color: #DA9F5B !important;
+  color: #FFFFFF !important;
+  border-color: #DA9F5B !important;
+}
+
+a.btn-soft-danger,
+button.btn-soft-danger {
+  background-color: rgba(220, 53, 69, 0.12) !important;
+  color: #C82333 !important;
+  font-weight: 600 !important;
+  font-size: 0.82rem !important;
+  padding: 6px 14px !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(220, 53, 69, 0.25) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  transition: all 0.18s ease !important;
+}
+
+a.btn-soft-danger:hover,
+button.btn-soft-danger:hover {
+  background-color: #DC3545 !important;
+  color: #FFFFFF !important;
+  border-color: #DC3545 !important;
+}

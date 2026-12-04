@@ -2,6 +2,7 @@ import { Component, inject } from '@angular/core';
 import { CategoryService } from '../../../services/category-service';
 import { Router, RouterLink } from '@angular/router';
 import { FormsModule } from '@angular/forms';
+import { NotificationService } from '../../../services/notification-service';
 
 @Component({
   imports: [FormsModule, RouterLink],
@@ -14,6 +15,7 @@ export class CategoryUpdate {
   // @Input() id: Number;
 
   private categoryService = inject(CategoryService);
+  private notify = inject(NotificationService);
   private router = inject(Router);
   // private cdr = inject(ChangeDetectorRef);
 
@@ -36,11 +38,13 @@ export class CategoryUpdate {
 
   update(): void {
     this.categoryService.update(this.category).subscribe({
-      next: () => {
+      next: (res) => {
         this.router.navigate(['/admin/categories']);
+        this.notify.success(res || 'Kategori başarıyla güncellendi.');
       },
       error: (err) => {
         console.log(err);
+        this.notify.error('Kategori güncellenirken bir hata oluştu');
       },
     });
   }

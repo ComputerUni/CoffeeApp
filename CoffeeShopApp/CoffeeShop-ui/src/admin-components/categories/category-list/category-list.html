@@ -1,25 +1,50 @@
-<h3>Kategoriler</h3>
+<div class="koppee-card">
+  <div
+    class="p-4 d-flex justify-content-between align-items-center"
+    style="border-bottom: 1px solid #f2ece4"
+  >
+    <div>
+      <h4 class="m-0 font-weight-bold" style="color: #241714; letter-spacing: -0.02em">
+        Kategoriler
+      </h4>
+      <small class="text-muted">Menüde yer alan ürün kategorilerini görüntüleyin ve yönetin</small>
+    </div>
+    <a routerLink="create" class="btn btn-koppee-primary">
+      <i class="fas fa-plus mr-1"></i> Yeni Kategori
+    </a>
+  </div>
 
-<table class="table table-hover">
-  <thead>
-    <tr>
-      <th>#</th>
-      <th>Kategori Adı</th>
-      <th>İşlemler</th>
-    </tr>
-  </thead>
-  <tbody>
-    @for (item of categories(); track $index) {
-      <tr>
-        <td>{{ $index + 1 }}</td>
-        <td>{{ item.name }}</td>
-        <td class="d-flex gap-2">
-          <a class="btn btn-outline-danger" (click)="delete(item.id)">Sil</a>
-          <a class="btn btn-outline-warning" routerLink="update" [state]="{category: item}">Güncelle</a>
-        </td>
-      </tr>
-    }
-  </tbody>
-</table>
-
-<a routerLink="create" class="btn btn-outline-success">Yeni Kategori</a>
+  <div class="table-responsive">
+    <table class="table koppee-table mb-0">
+      <thead>
+        <tr>
+          <th style="width: 75px">#</th>
+          <th>Kategori Adı</th>
+          <th class="text-right" style="width: 220px">İşlemler</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of categories(); track item.id) {
+          <tr>
+            <td class="text-muted font-weight-semibold">{{ $index + 1 }}</td>
+            <td class="font-weight-semibold" style="color: #241714">{{ item.name }}</td>
+            <td class="text-right" style="white-space: nowrap">
+              <a routerLink="update" [state]="{ category: item }" class="btn btn-soft-warning mr-2">
+                <i class="fas fa-pen mr-1"></i> Düzenle
+              </a>
+              <button type="button" class="btn btn-soft-danger" (click)="delete(item.id)">
+                <i class="fas fa-trash-alt mr-1"></i> Sil
+              </button>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="3" class="text-center py-5 text-muted">
+              Henüz kayıtlı kategori bulunmuyor.
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

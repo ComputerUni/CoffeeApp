@@ -27,12 +27,13 @@ export class CategoryList implements OnInit {
     });
   }
 
-  delete(id) {
+  delete(id: number) {
     this.notify.confirmDelete().then((result) => {
       if (result.isConfirmed) {
         this.categoryService.delete(id).subscribe({
           next: () => {
             this.categories.update((list) => list.filter((item) => item.id !== id));
+            this.notify.success('Kategori başarıyla silindi');
           },
           error: (err) => {
             console.error(err);
