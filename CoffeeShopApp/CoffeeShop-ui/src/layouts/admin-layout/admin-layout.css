@@ -1,0 +1,13 @@
+.nav-pills .nav-link.active {
+  background-color: #DA9F5B !important;
+  color: #33211D !important;
+  font-weight: 600;
+}
+
+.nav-pills .nav-link.active i {
+  color: #33211D !important;
+}
+
+.nav-pills .nav-link:hover:not(.active) {
+  background-color: rgba(218, 159, 91, 0.15);
+}

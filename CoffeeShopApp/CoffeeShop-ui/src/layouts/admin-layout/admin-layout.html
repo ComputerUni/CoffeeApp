@@ -1,37 +1,87 @@
-<nav class="navbar navbar-expand-lg" style="background-color: #0d6efd;" data-bs-theme="dark">  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Admin Paneli</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link" routerLink="categories">Kategoriler</a>
-        </li>
-         <li class="nav-item">
-          <a class="nav-link" routerLink="categories">Menü</a>
-        </li>
-         <li class="nav-item">
-          <a class="nav-link" routerLink="categories">İletişim</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" routerLink="">Ana Sayfaya Dön</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" (click)="logout()">Çıkış Yap</a>
-        </li>
-         <li class="nav-item">
-          <a class="nav-link offset-2">{{userName}}</a>
-        </li>
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-        <button class="btn btn-outline-success" type="submit">Search</button>
-      </form>
-    </div>
-  </div>
-</nav>
+<div class="d-flex" style="min-height: 100vh; background-color: #FFFBF2;">
+  <nav class="text-white p-3 d-flex flex-column" style="width: 260px; background-color: #33211D; flex-shrink: 0;">
+    <a routerLink="/admin" class="navbar-brand text-center mb-4 border-bottom border-secondary pb-3">
+      <h2 class="m-0 text-uppercase text-white font-weight-bold">KOPPEE <span style="color: #DA9F5B;">ADMIN</span></h2>
+    </a>
 
-<div class="container-fluid">
-  <router-outlet></router-outlet>
+    <ul class="nav nav-pills flex-column mb-auto">
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/categories" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-tags mr-2" style="color: #DA9F5B;"></i> Kategoriler
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/products" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-coffee mr-2" style="color: #DA9F5B;"></i> Ürünler (Menü)
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/reservations" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-calendar-check mr-2" style="color: #DA9F5B;"></i> Rezervasyonlar
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/banners" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-images mr-2" style="color: #DA9F5B;"></i> Banner (Slider)
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/abouts" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-info-circle mr-2" style="color: #DA9F5B;"></i> Hakkımızda
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/services" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-concierge-bell mr-2" style="color: #DA9F5B;"></i> Hizmetlerimiz
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/special-offers" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-percent mr-2" style="color: #DA9F5B;"></i> Özel Teklifler
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/testimonials" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-comments mr-2" style="color: #DA9F5B;"></i> Müşteri Yorumları
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/contacts" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-envelope mr-2" style="color: #DA9F5B;"></i> Gelen Mesajlar
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/contact-infos" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-map-marker-alt mr-2" style="color: #DA9F5B;"></i> İletişim Bilgileri
+        </a>
+      </li>
+      <li class="nav-item mb-1">
+        <a routerLink="/admin/subscribers" routerLinkActive="active" class="nav-link text-white">
+          <i class="fas fa-users mr-2" style="color: #DA9F5B;"></i> Bülten Aboneleri
+        </a>
+      </li>
+    </ul>
+
+    <div class="border-top border-secondary pt-3 mt-3">
+      <a routerLink="/" target="_blank" class="btn btn-outline-light btn-sm btn-block mb-2">
+        <i class="fas fa-external-link-alt mr-1"></i> Siteye Git
+      </a>
+      <button (click)="logout()" class="btn btn-danger btn-sm btn-block">
+        <i class="fas fa-sign-out-alt mr-1"></i> Çıkış Yap
+      </button>
+    </div>
+  </nav>
+
+  <div class="flex-grow-1 d-flex flex-column">
+    <header class="bg-white shadow-sm px-4 py-3 d-flex justify-content-between align-items-center">
+      <h5 class="m-0 font-weight-bold" style="color: #33211D;">Yönetim Paneli</h5>
+      <span class="badge px-3 py-2 text-white" style="background-color: #DA9F5B;">
+        <i class="fas fa-user mr-1"></i> {{ userName }}
+      </span>
+    </header>
+
+    <main class="p-4 flex-grow-1">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
 </div>
