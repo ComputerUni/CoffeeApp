@@ -1,8 +1,9 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
 import { CategoryService } from '../../../services/category-service';
 import { Router, RouterLink } from '@angular/router';
 import { FormsModule } from '@angular/forms';
 import { NotificationService } from '../../../services/notification-service';
+import { Category } from '../../../models/category';
 
 @Component({
   imports: [FormsModule, RouterLink],
@@ -10,7 +11,7 @@ import { NotificationService } from '../../../services/notification-service';
   styleUrl: './category-update.css',
   templateUrl: './category-update.html',
 })
-export class CategoryUpdate {
+export class CategoryUpdate implements OnInit {
   //Update etmek için id değerini yakalamamız gerekiyor bu yüzden Input oluşturuyoruz.
   // @Input() id: Number;
 
@@ -19,9 +20,17 @@ export class CategoryUpdate {
   private router = inject(Router);
   // private cdr = inject(ChangeDetectorRef);
 
-  category = history.state?.category;
+  category: Category = {} as Category;
 
-  // category = {} as Category;
+  ngOnInit(): void {
+    const rowData = history.state?.category as Category | undefined;
+    if (!rowData) {
+      this.router.navigate(['/admin/categories']);
+      return;
+    }
+
+    this.category = { ...rowData };
+  }
 
   //Sayfa yüklenir yüklenmez değeri sayfada basmak için
   // ngOnInit(): void {
@@ -39,8 +48,8 @@ export class CategoryUpdate {
   update(): void {
     this.categoryService.update(this.category).subscribe({
       next: (res) => {
-        this.router.navigate(['/admin/categories']);
         this.notify.success(res || 'Kategori başarıyla güncellendi.');
+        this.router.navigate(['/admin/categories']);
       },
       error: (err) => {
         console.log(err);

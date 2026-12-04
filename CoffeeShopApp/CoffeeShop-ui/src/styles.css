@@ -221,3 +221,24 @@ button.btn-soft-danger:hover {
   color: #FFFFFF !important;
   border-color: #DC3545 !important;
 }
+
+@keyframes slideInFromRight {
+  0% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  75% {
+    opacity: 1;
+    transform: translateX(-6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.koppee-toast-slide {
+  animation: slideInFromRight 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  box-shadow: 0 10px 25px rgba(36, 23, 20, 0.12) !important;
+  border-radius: 10px !important;
+}
