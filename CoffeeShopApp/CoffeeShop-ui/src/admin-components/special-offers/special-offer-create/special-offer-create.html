@@ -1,0 +1,118 @@
+<div class="container-fluid py-3">
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+      <div class="koppee-card p-4 p-md-5">
+        <div
+          class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-3 border-bottom"
+        >
+          <div>
+            <h4 class="font-weight-bold mb-1" style="color: #2c1e1a">Yeni Özel Teklif Ekle</h4>
+            <p class="text-muted small mb-0">
+              İndirim oranı, kampanya başlığı ve avantaj maddelerini eksiksiz doldurunuz.
+            </p>
+          </div>
+          <a routerLink="/admin/special-offers" class="btn btn-soft-warning mt-2 mt-sm-0">
+            <i class="fas fa-arrow-left mr-2"></i>Listeye Dön
+          </a>
+        </div>
+
+        <form #createForm="ngForm" (ngSubmit)="create()">
+          <h6 class="font-weight-bold text-uppercase small mb-3" style="color: #da9f5b">
+            <i class="fas fa-tags mr-2"></i>Genel Kampanya Bilgileri
+          </h6>
+          <div class="row">
+            <div class="col-md-4 form-group mb-3">
+              <label class="koppee-form-label">İndirim Oranı</label>
+              <input
+                type="text"
+                name="discountRate"
+                [(ngModel)]="specialOffer.discountRate"
+                class="form-control koppee-input"
+                placeholder="Örn: %50 İNDİRİM"
+                required
+              />
+            </div>
+
+            <div class="col-md-8 form-group mb-3">
+              <label class="koppee-form-label">Kampanya Başlığı</label>
+              <input
+                type="text"
+                name="title"
+                [(ngModel)]="specialOffer.title"
+                class="form-control koppee-input"
+                placeholder="Örn: Pazar Gününe Özel Kahve Fırsatı"
+                required
+              />
+            </div>
+
+            <div class="col-12 form-group mb-3">
+              <label class="koppee-form-label">Açıklama</label>
+              <textarea
+                name="description"
+                [(ngModel)]="specialOffer.description"
+                rows="3"
+                class="form-control koppee-input"
+                placeholder="Örn: Yalnızca Pazar günleri tüm filtre kahve ve el yapımı tatlılarda geçerlidir..."
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <hr class="my-4" />
+
+          <h6 class="font-weight-bold text-uppercase small mb-3" style="color: #da9f5b">
+            <i class="fas fa-check-circle mr-2"></i>Kampanya Özellikleri (3 Madde)
+          </h6>
+          <div class="row">
+            <div class="col-md-4 form-group mb-3">
+              <label class="koppee-form-label">Özellik 1</label>
+              <input
+                type="text"
+                name="feature1"
+                [(ngModel)]="specialOffer.feature1"
+                class="form-control koppee-input"
+                placeholder="Örn: Tüm taze kavrum kahvelerde geçerli"
+                required
+              />
+            </div>
+
+            <div class="col-md-4 form-group mb-3">
+              <label class="koppee-form-label">Özellik 2</label>
+              <input
+                type="text"
+                name="feature2"
+                [(ngModel)]="specialOffer.feature2"
+                class="form-control koppee-input"
+                placeholder="Örn: Yanında 1 adet kruvasan ikramı"
+                required
+              />
+            </div>
+
+            <div class="col-md-4 form-group mb-3">
+              <label class="koppee-form-label">Özellik 3</label>
+              <input
+                type="text"
+                name="feature3"
+                [(ngModel)]="specialOffer.feature3"
+                class="form-control koppee-input"
+                placeholder="Örn: 10:00 - 18:00 saatleri arasında"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-end pt-3 border-top mt-3">
+            <button
+              type="submit"
+              [disabled]="createForm.invalid"
+              class="btn btn-koppee-primary"
+              style="background-color: #da9f5b !important; color: #ffffff !important"
+            >
+              <i class="fas fa-save mr-2"></i>Kaydet
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

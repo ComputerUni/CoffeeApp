@@ -6,7 +6,7 @@ import { Product } from '../models/product';
   providedIn: 'root',
 })
 export class ProductService {
-  baseUrl: 'https://localhost:7250/api/products/';
+  baseUrl= 'https://localhost:7250/api/products/';
   private http = inject(HttpClient);
 
   getAll() {

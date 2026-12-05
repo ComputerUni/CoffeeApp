@@ -1,0 +1,97 @@
+<div class="container-fluid py-3">
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+      <div class="koppee-card p-4 p-md-5">
+        <div
+          class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-3 border-bottom"
+        >
+          <div>
+            <h4 class="font-weight-bold mb-1" style="color: #2c1e1a">Yeni Hizmet Ekle</h4>
+            <p class="text-muted small mb-0">
+              Hizmet bilgilerini eksiksiz doldurunuz.
+            </p>
+          </div>
+          <a routerLink="/admin/services" class="btn btn-soft-warning mt-2 mt-sm-0">
+            <i class="fas fa-arrow-left mr-2"></i>Listeye Dön
+          </a>
+        </div>
+
+        <form #updateForm="ngForm" (ngSubmit)="update()">
+          <input type="hidden" name="id" [(ngModel)]="service.id">
+          <h6 class="font-weight-bold text-uppercase small mb-3" style="color: #da9f5b">
+            <i class="fas fa-info-circle mr-2"></i>Başlık ve Icon Bilgileri
+          </h6>
+          <div class="row">
+            <div class="col-md-6 form-group mb-3">
+              <label class="koppee-form-label">Başlık</label>
+              <input
+                type="text"
+                name="title"
+                [(ngModel)]="service.title"
+                class="form-control koppee-input"
+                placeholder="Örn: 1950'den Beri Taze Kahve"
+                required
+              />
+            </div>
+
+            <div class="col-md-6 form-group mb-3">
+              <label class="koppee-form-label">Icon</label>
+              <input
+                type="text"
+                name="subtitle"
+                [(ngModel)]="service.icon"
+                class="form-control koppee-input"
+                placeholder="Örn: Geleneksel Kavurma Sanatı"
+                required
+              />
+            </div>
+
+            <div class="col-12 form-group mb-3">
+              <label class="koppee-form-label">Görsel URL</label>
+              <input
+                type="text"
+                name="imageUrl"
+                [(ngModel)]="service.imageUrl"
+                class="form-control koppee-input"
+                placeholder="Örn: /img/carousel-1.jpg"
+                required
+              />
+            </div>
+          </div>
+
+          <hr class="my-4" />
+
+          <h6 class="font-weight-bold text-uppercase small mb-3" style="color: #da9f5b">
+            <i class="fas fa-align-left mr-2"></i>Açıklama Alanı
+          </h6>
+          <div class="row">
+            <div class="col-12 form-group mb-3">
+              <label class="koppee-form-label">Hizmet Açıklaması</label>
+              <textarea
+                name="description"
+                [(ngModel)]="service.description"
+                rows="4"
+                class="form-control koppee-input"
+                placeholder="Slider üzerinde görünecek kısa açıklamayı girin..."
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-end pt-3 border-top mt-3">
+            <button
+              type="submit"
+              [disabled]="updateForm.invalid"
+              class="btn btn-koppee-primary"
+              style="background-color: #da9f5b !important; color: #ffffff !important"
+            >
+              <i class="fas fa-save mr-2"></i>Güncelle
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+

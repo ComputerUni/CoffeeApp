@@ -14,6 +14,15 @@ import { AboutUpdate } from '../admin-components/abouts/about-update/about-updat
 import { BannerList } from '../admin-components/banners/banner-list/banner-list';
 import { BannerCreate } from '../admin-components/banners/banner-create/banner-create';
 import { BannerUpdate } from '../admin-components/banners/banner-update/banner-update';
+import { ServiceList } from '../admin-components/services/service-list/service-list';
+import { ServiceCreate } from '../admin-components/services/service-create/service-create';
+import { ServiceUpdate } from '../admin-components/services/service-update/service-update';
+import { SpecialOfferList } from '../admin-components/special-offers/special-offer-list/special-offer-list';
+import { SpecialOfferCreate } from '../admin-components/special-offers/special-offer-create/special-offer-create';
+import { SpecialOfferUpdate } from '../admin-components/special-offers/special-offer-update/special-offer-update';
+import { ProductList } from '../admin-components/products/product-list/product-list';
+import { ProductCreate } from '../admin-components/products/product-create/product-create';
+import { ProductUpdate } from '../admin-components/products/product-update/product-update';
 
 export const routes: Routes = [
   {
@@ -41,9 +50,21 @@ export const routes: Routes = [
       { path: 'abouts/create', component: AboutCreate },
       { path: 'abouts/update', component: AboutUpdate },
 
-       { path: 'banners', component: BannerList },
+      { path: 'banners', component: BannerList },
       { path: 'banners/create', component: BannerCreate },
       { path: 'banners/update', component: BannerUpdate },
+
+      { path: 'services', component: ServiceList },
+      { path: 'services/create', component: ServiceCreate },
+      { path: 'services/update', component: ServiceUpdate },
+
+      { path: 'specialOffers', component: SpecialOfferList },
+      { path: 'specialOffers/create', component: SpecialOfferCreate },
+      { path: 'specialOffers/update', component: SpecialOfferUpdate },
+
+      { path: 'products', component: ProductList },
+      { path: 'products/create', component: ProductCreate },
+      { path: 'products/update', component: ProductUpdate },
     ],
   },
 ];
