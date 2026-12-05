@@ -1,0 +1,89 @@
+<div class="container-fluid py-3">
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+      <div class="koppee-card p-4 p-md-5">
+        <div
+          class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-3 border-bottom"
+        >
+          <div>
+            <h4 class="font-weight-bold mb-1" style="color: #2c1e1a">Müşteri Yorumunu Güncelle</h4>
+            <p class="text-muted small mb-0">
+              Müşteri bilgilerini ve yorum içeriğini düzenleyip kaydedebilirsiniz.
+            </p>
+          </div>
+          <a routerLink="/admin/testimonials" class="btn btn-soft-warning mt-2 mt-sm-0">
+            <i class="fas fa-arrow-left mr-2"></i>Listeye Dön
+          </a>
+        </div>
+
+        <form #updateForm="ngForm" (ngSubmit)="update()">
+          <input type="hidden" name="id" [(ngModel)]="testimonial.id" />
+
+          <h6 class="font-weight-bold text-uppercase small mb-3" style="color: #da9f5b">
+            <i class="fas fa-comment-dots mr-2"></i>Müşteri ve Yorum Bilgileri
+          </h6>
+          <div class="row">
+            <div class="col-md-6 form-group mb-3">
+              <label class="koppee-form-label">Müşteri Adı</label>
+              <input
+                type="text"
+                name="clientName"
+                [(ngModel)]="testimonial.clientName"
+                class="form-control koppee-input"
+                placeholder="Örn: Zeynep Yılmaz"
+                required
+              />
+            </div>
+
+            <div class="col-md-6 form-group mb-3">
+              <label class="koppee-form-label">Meslek / Unvan</label>
+              <input
+                type="text"
+                name="profession"
+                [(ngModel)]="testimonial.profession"
+                class="form-control koppee-input"
+                placeholder="Örn: Grafik Tasarımcı"
+                required
+              />
+            </div>
+
+            <div class="col-12 form-group mb-3">
+              <label class="koppee-form-label">Görsel URL</label>
+              <input
+                type="text"
+                name="imageUrl"
+                [(ngModel)]="testimonial.imageUrl"
+                class="form-control koppee-input"
+                placeholder="Örn: /img/testimonial-1.jpg"
+                required
+              />
+            </div>
+
+            <div class="col-12 form-group mb-3">
+              <label class="koppee-form-label">Yorum</label>
+              <textarea
+                name="comment"
+                [(ngModel)]="testimonial.comment"
+                rows="4"
+                class="form-control koppee-input"
+                placeholder="Müşterinin kafe ve kahveler hakkındaki görüşünü yazın..."
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-end pt-3 border-top mt-3">
+            <button
+              type="submit"
+              [disabled]="updateForm.invalid"
+              class="btn btn-koppee-primary"
+              style="background-color: #da9f5b !important; color: #ffffff !important"
+            >
+              <i class="fas fa-check mr-2"></i>Güncelle
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

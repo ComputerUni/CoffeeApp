@@ -1,0 +1,82 @@
+<div class="koppee-card">
+  <div
+    class="p-4 d-flex justify-content-between align-items-center"
+    style="border-bottom: 1px solid #f2ece4"
+  >
+    <div>
+      <h4 class="m-0 font-weight-bold" style="color: #241714; letter-spacing: -0.02em">
+        Müşteri Yorumları
+      </h4>
+      <small class="text-muted">Ana sayfada sergilenen müşteri değerlendirmelerini yönetin</small>
+    </div>
+    <a routerLink="create" class="btn btn-koppee-primary">
+      <i class="fas fa-plus mr-1"></i> Yeni Yorum
+    </a>
+  </div>
+
+  <div class="table-responsive">
+    <table class="table koppee-table mb-0">
+      <thead>
+        <tr>
+          <th style="width: 60px">#</th>
+          <th style="width: 85px">Görsel</th>
+          <th>Müşteri Adı</th>
+          <th>Meslek / Unvan</th>
+          <th>Yorum</th>
+          <th class="text-right" style="width: 220px">İşlemler</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of testimonials(); track item.id) {
+          <tr>
+            <td class="text-muted font-weight-semibold">{{ $index + 1 }}</td>
+            <td>
+              <img
+                [src]="item.imageUrl"
+                [alt]="item.clientName"
+                class="rounded-circle shadow-sm border"
+                style="width: 52px; height: 52px; object-fit: cover"
+              />
+            </td>
+            <td class="font-weight-semibold" style="color: #241714">{{ item.clientName }}</td>
+            <td>
+              <span
+                class="badge px-2 py-1 font-weight-semibold"
+                style="background-color: #fff3e2; color: #da9f5b"
+              >
+                {{ item.profession }}
+              </span>
+            </td>
+            <td>
+              <div
+                class="text-muted small text-truncate"
+                style="max-width: 280px"
+                [title]="item.comment"
+              >
+                {{ item.comment }}
+              </div>
+            </td>
+            <td class="text-right" style="white-space: nowrap">
+              <a
+                routerLink="update"
+                [state]="{ testimonial: item }"
+                class="btn btn-soft-warning mr-2"
+              >
+                <i class="fas fa-pen mr-1"></i> Düzenle
+              </a>
+              <button type="button" class="btn btn-soft-danger" (click)="delete(item.id)">
+                <i class="fas fa-trash-alt mr-1"></i> Sil
+              </button>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="6" class="text-center py-5 text-muted">
+              Henüz kayıtlı müşteri yorumu bulunmuyor.
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -23,6 +23,11 @@ import { SpecialOfferUpdate } from '../admin-components/special-offers/special-o
 import { ProductList } from '../admin-components/products/product-list/product-list';
 import { ProductCreate } from '../admin-components/products/product-create/product-create';
 import { ProductUpdate } from '../admin-components/products/product-update/product-update';
+import { TestimonialList } from '../admin-components/testimonials/testimonial-list/testimonial-list';
+import { TestimonialCreate } from '../admin-components/testimonials/testimonial-create/testimonial-create';
+import { TestimonialUpdate } from '../admin-components/testimonials/testimonial-update/testimonial-update';
+import { SubscriberList } from '../admin-components/subscribers/subscriber-list/subscriber-list';
+import { ContactList } from '../admin-components/contacts/contact-list/contact-list';
 
 export const routes: Routes = [
   {
@@ -65,6 +70,14 @@ export const routes: Routes = [
       { path: 'products', component: ProductList },
       { path: 'products/create', component: ProductCreate },
       { path: 'products/update', component: ProductUpdate },
+
+      { path: 'testimonials', component: TestimonialList },
+      { path: 'testimonials/create', component: TestimonialCreate },
+      { path: 'testimonials/update', component: TestimonialUpdate },
+
+      { path: 'subscribers', component: SubscriberList },
+
+      { path: 'contacts', component: ContactList },
     ],
   },
 ];
