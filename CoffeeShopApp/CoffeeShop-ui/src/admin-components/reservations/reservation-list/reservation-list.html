@@ -1,0 +1,110 @@
+<div class="koppee-card">
+  <div
+    class="p-4 d-flex justify-content-between align-items-center"
+    style="border-bottom: 1px solid #f2ece4"
+  >
+    <div>
+      <h4 class="m-0 font-weight-bold" style="color: #241714; letter-spacing: -0.02em">
+        Rezervasyonlar
+      </h4>
+      <small class="text-muted">Müşteri masa rezervasyonlarını görüntüleyin, onaylayın veya iptal edin</small>
+    </div>
+    <span
+      class="badge px-3 py-2 font-weight-semibold"
+      style="background-color: #fff3e2; color: #da9f5b; font-size: 0.85rem"
+    >
+      Toplam {{ reservations().length }} Rezervasyon
+    </span>
+  </div>
+
+  <div class="table-responsive">
+    <table class="table koppee-table mb-0">
+      <thead>
+        <tr>
+          <th style="width: 60px">#</th>
+          <th>Müşteri</th>
+          <th>Tarih & Saat</th>
+          <th>Kişi Sayısı</th>
+          <th>Durum</th>
+          <th class="text-right" style="width: 280px">İşlemler</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of reservations(); track item.id) {
+          <tr>
+            <td class="text-muted font-weight-semibold">{{ $index + 1 }}</td>
+            <td>
+              <div class="font-weight-semibold" style="color: #241714">{{ item.name }}</div>
+              <small class="text-muted">{{ item.email }}</small>
+            </td>
+            <td class="text-muted">
+              <div><i class="far fa-calendar-alt mr-1" style="color: #da9f5b"></i>{{ item.reservationDate }}</div>
+              <small><i class="far fa-clock mr-1" style="color: #da9f5b"></i>{{ item.reservationTime }}</small>
+            </td>
+            <td class="font-weight-semibold" style="color: #241714">
+              <i class="fas fa-users mr-1" style="color: #da9f5b"></i>{{ item.personCount }} Kişi
+            </td>
+            <td>
+              @switch (item.reservationStatus) {
+                @case (ReservationStatus.Approved) {
+                  <span class="badge badge-success px-2 py-1 font-weight-semibold">
+                    {{ statusLabels[item.reservationStatus] }}
+                  </span>
+                }
+                @case (ReservationStatus.Cancelled) {
+                  <span class="badge badge-danger px-2 py-1 font-weight-semibold">
+                    {{ statusLabels[item.reservationStatus] }}
+                  </span>
+                }
+                @default {
+                  <span
+                    class="badge px-2 py-1 font-weight-semibold"
+                    style="background-color: #fff3e2; color: #da9f5b"
+                  >
+                    {{ statusLabels[item.reservationStatus] }}
+                  </span>
+                }
+              }
+            </td>
+            <td class="text-right" style="white-space: nowrap">
+              @if (item.reservationStatus !== ReservationStatus.Approved) {
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline-success mr-1"
+                  (click)="changeStatus(item.id, ReservationStatus.Approved)"
+                  title="Onayla"
+                >
+                  <i class="fas fa-check mr-1"></i> Onayla
+                </button>
+              }
+              @if (item.reservationStatus !== ReservationStatus.Cancelled) {
+                <button
+                  type="button"
+                  class="btn btn-sm btn-soft-warning mr-1"
+                  (click)="changeStatus(item.id, ReservationStatus.Cancelled)"
+                  title="İptal Et"
+                >
+                  <i class="fas fa-ban mr-1"></i> İptal
+                </button>
+              }
+              <button
+                type="button"
+                class="btn btn-sm btn-soft-danger"
+                (click)="delete(item.id)"
+                title="Sil"
+              >
+                <i class="fas fa-trash-alt"></i>
+              </button>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="6" class="text-center py-5 text-muted">
+              Henüz kayıtlı rezervasyon bulunmuyor.
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -1,4 +1,5 @@
 ﻿using JwtWithIdentity.API.DTOs.ReservationDtos;
+using JwtWithIdentity.API.Enums;
 using JwtWithIdentity.API.Services.ReservationServices;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
@@ -28,6 +29,13 @@ namespace JwtWithIdentity.API.Controllers
         {
             await _service.UpdateAsync(dto);
             return Ok("Rezervasyon bilgisi başarıyla güncellendi.");
+        }
+
+        [HttpPut("ChangeStatus/{id}/{status}")]
+        public async Task<IActionResult> ChangeStatus(int id, ReservationStatus status)
+        {
+            await _service.ChangeReservationStatusAsync(id, status);
+            return Ok("Rezervasyon durumu güncellendi.");
         }
 
         [HttpGet("{id}")]

@@ -28,6 +28,7 @@ import { TestimonialCreate } from '../admin-components/testimonials/testimonial-
 import { TestimonialUpdate } from '../admin-components/testimonials/testimonial-update/testimonial-update';
 import { SubscriberList } from '../admin-components/subscribers/subscriber-list/subscriber-list';
 import { ContactList } from '../admin-components/contacts/contact-list/contact-list';
+import { ReservationList } from '../admin-components/reservations/reservation-list/reservation-list';
 
 export const routes: Routes = [
   {
@@ -78,6 +79,8 @@ export const routes: Routes = [
       { path: 'subscribers', component: SubscriberList },
 
       { path: 'contacts', component: ContactList },
+
+      { path: 'reservations', component: ReservationList },
     ],
   },
 ];

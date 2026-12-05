@@ -1,0 +1,76 @@
+<div class="koppee-card">
+  <div
+    class="p-4 d-flex justify-content-between align-items-center"
+    style="border-bottom: 1px solid #f2ece4"
+  >
+    <div>
+      <h4 class="m-0 font-weight-bold" style="color: #241714; letter-spacing: -0.02em">
+        İletişim Bilgisini Güncelle
+      </h4>
+      <small class="text-muted">Mevcut adres, telefon, e-posta veya harita bağlantısını düzenleyin</small>
+    </div>
+    <a routerLink="/admin/contactInfos" class="btn btn-light">
+      <i class="fas fa-arrow-left mr-1"></i> Listeye Dön
+    </a>
+  </div>
+
+  <div class="p-4">
+    <form #updateForm="ngForm" (ngSubmit)="update()">
+
+      <input type="hidden" name="id" [(ngModel)]="contactInfo.id" />
+
+      <div class="row">
+        <div class="col-md-6 form-group">
+          <label class="font-weight-semibold" style="color: #241714">Telefon Numarası</label>
+          <input
+            type="text"
+            class="form-control"
+            name="phone"
+            [(ngModel)]="contactInfo.phone"
+            required
+          />
+        </div>
+
+        <div class="col-md-6 form-group">
+          <label class="font-weight-semibold" style="color: #241714">E-Posta Adresi</label>
+          <input
+            type="email"
+            class="form-control"
+            name="email"
+            [(ngModel)]="contactInfo.email"
+            required
+          />
+        </div>
+
+        <div class="col-12 form-group">
+          <label class="font-weight-semibold" style="color: #241714">Açık Adres</label>
+          <textarea
+            class="form-control"
+            name="address"
+            rows="2"
+            [(ngModel)]="contactInfo.address"
+            required
+          ></textarea>
+        </div>
+
+        <div class="col-12 form-group">
+          <label class="font-weight-semibold" style="color: #241714">Harita URL (Google Maps Embed Linki)</label>
+          <input
+            type="text"
+            class="form-control"
+            name="mapUrl"
+            [(ngModel)]="contactInfo.mapUrl"
+            required
+          />
+        </div>
+      </div>
+
+      <div class="mt-3 d-flex justify-content-end">
+        <a routerLink="/admin/contactInfos" class="btn btn-light mr-2">İptal</a>
+        <button type="submit" class="btn btn-koppee" [disabled]="updateForm.invalid">
+          <i class="fas fa-sync-alt mr-1"></i> Güncelle
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

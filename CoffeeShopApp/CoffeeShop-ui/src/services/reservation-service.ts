@@ -1,3 +1,4 @@
+import { ReservationStatus } from './../enums/reservation-status';
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { Reservation } from '../models/reservation';
@@ -5,7 +6,6 @@ import { Reservation } from '../models/reservation';
 @Injectable({
   providedIn: 'root',
 })
-
 export class ReservationService {
   baseUrl = 'https://localhost:7250/api/reservations/';
   private http = inject(HttpClient);
@@ -28,5 +28,11 @@ export class ReservationService {
 
   delete(id: number) {
     return this.http.delete(this.baseUrl + id, { responseType: 'text' });
+  }
+
+  changeStatus(id: number, status: ReservationStatus) {
+    return this.http.put(this.baseUrl + 'ChangeStatus/' + id + '/' + status, null, {
+      responseType: 'text',
+    });
   }
 }

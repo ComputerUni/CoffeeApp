@@ -8,6 +8,11 @@ namespace JwtWithIdentity.API.Services.ReservationServices
 {
     public class ReservationService(IReservationRepository _repository, IMapper _mapper) : IReservationService
     {
+        public async Task ChangeReservationStatusAsync(int id, ReservationStatus status)
+        {
+            await _repository.ChangeReservationStatusAsync(id, status);
+        }
+
         public async Task CreateAsync(CreateReservationDto dto)
         {
             var reservation = _mapper.Map<Reservation>(dto);

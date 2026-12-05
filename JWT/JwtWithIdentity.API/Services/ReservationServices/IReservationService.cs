@@ -1,5 +1,6 @@
 ﻿using JwtWithIdentity.API.DTOs.ProductDtos;
 using JwtWithIdentity.API.DTOs.ReservationDtos;
+using JwtWithIdentity.API.Enums;
 
 namespace JwtWithIdentity.API.Services.ReservationServices
 {
@@ -10,5 +11,7 @@ namespace JwtWithIdentity.API.Services.ReservationServices
         Task CreateAsync(CreateReservationDto dto);
         Task UpdateAsync(UpdateReservationDto dto);
         Task DeleteAsync(int id);
+        Task ChangeReservationStatusAsync(int id, ReservationStatus status);
+
     }
 }
