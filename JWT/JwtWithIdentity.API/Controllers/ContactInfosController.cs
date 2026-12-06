@@ -1,7 +1,5 @@
 ﻿using JwtWithIdentity.API.DTOs.ContactInfoDtos;
-using JwtWithIdentity.API.Entities;
 using JwtWithIdentity.API.Services.ContactInfoServices;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
