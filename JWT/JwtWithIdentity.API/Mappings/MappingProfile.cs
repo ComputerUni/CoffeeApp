@@ -4,12 +4,15 @@ using JwtWithIdentity.API.DTOs.BannerDtos;
 using JwtWithIdentity.API.DTOs.CategoryDtos;
 using JwtWithIdentity.API.DTOs.ContactDtos;
 using JwtWithIdentity.API.DTOs.ContactInfoDtos;
+using JwtWithIdentity.API.DTOs.OfferDtos;
 using JwtWithIdentity.API.DTOs.ProductDtos;
 using JwtWithIdentity.API.DTOs.ReservationDtos;
 using JwtWithIdentity.API.DTOs.ServiceDtos;
+using JwtWithIdentity.API.DTOs.SocialMediaDtos;
 using JwtWithIdentity.API.DTOs.SpecialOfferDtos;
 using JwtWithIdentity.API.DTOs.SubscriberDtos;
 using JwtWithIdentity.API.DTOs.TestimonialDtos;
+using JwtWithIdentity.API.DTOs.WorkingHourDtos;
 using JwtWithIdentity.API.Entities;
 
 namespace JwtWithIdentity.API.Mappings
@@ -61,6 +64,18 @@ namespace JwtWithIdentity.API.Mappings
 
             CreateMap<Subscriber, ResultSubscriberDto>();
             CreateMap<Subscriber, CreateSubscriberDto>().ReverseMap();
+
+            CreateMap<SocialMedia, ResultSocialMediaDto>();
+            CreateMap<SocialMedia, CreateSocialMediaDto>().ReverseMap();
+            CreateMap<SocialMedia, UpdateSocialMediaDto>().ReverseMap(); 
+
+            CreateMap<WorkingHour, ResultWorkingHourDto>();
+            CreateMap<WorkingHour, CreateWorkingHourDto>().ReverseMap();
+            CreateMap<WorkingHour, UpdateWorkingHourDto>().ReverseMap();
+
+            CreateMap<Offer, ResultOfferDto>();
+            CreateMap<Offer, CreateOfferDto>().ReverseMap();
+            CreateMap<Offer, UpdateOfferDto>().ReverseMap();
         }
     }
 }

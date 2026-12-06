@@ -6,6 +6,7 @@ namespace JwtWithIdentity.API.DTOs.ReservationDtos
     {
         public string Name { get; set; }
         public string Email { get; set; }
+        public string? Message { get; set; }
         public DateTime ReservationDate { get; set; }
         public string ReservationTime { get; set; }
         public int PersonCount { get; set; }

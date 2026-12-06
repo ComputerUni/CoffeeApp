@@ -29,6 +29,11 @@ import { TestimonialUpdate } from '../admin-components/testimonials/testimonial-
 import { SubscriberList } from '../admin-components/subscribers/subscriber-list/subscriber-list';
 import { ContactList } from '../admin-components/contacts/contact-list/contact-list';
 import { ReservationList } from '../admin-components/reservations/reservation-list/reservation-list';
+import { ContactInfoList } from '../admin-components/contact-infos/contact-info-list/contact-info-list';
+import { ContactInfoCreate } from '../admin-components/contact-infos/contact-info-create/contact-info-create';
+import { ContactInfoUpdate } from '../admin-components/contact-infos/contact-info-update/contact-info-update';
+import { About } from '../ui-components/about/about';
+import { Service } from '../ui-components/service/service';
 
 export const routes: Routes = [
   {
@@ -38,6 +43,8 @@ export const routes: Routes = [
     children: [
       { path: '', component: Home },
       { path: 'menu', component: Menu },
+      { path: 'about', component: About },
+      { path: 'service', component: Service },
       { path: 'login', component: Login },
     ],
   },
@@ -79,6 +86,10 @@ export const routes: Routes = [
       { path: 'subscribers', component: SubscriberList },
 
       { path: 'contacts', component: ContactList },
+
+      { path: 'contactInfos', component: ContactInfoList },
+      { path: 'contactInfos/create', component: ContactInfoCreate },
+      { path: 'contactInfos/update', component: ContactInfoUpdate },
 
       { path: 'reservations', component: ReservationList },
     ],

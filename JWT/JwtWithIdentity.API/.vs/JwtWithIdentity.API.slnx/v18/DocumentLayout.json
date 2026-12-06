@@ -1,36 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:controllers\\reservationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\services\\reservationservices\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:services\\reservationservices\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\services\\reservationservices\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:services\\reservationservices\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\repositories\\reservations\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:repositories\\reservations\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\repositories\\reservations\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:repositories\\reservations\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\repositories\\services\\iservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:repositories\\services\\iservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -38,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 629,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -55,97 +26,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ReservationsController.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\ReservationsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\ReservationsController.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\ReservationsController.cs",
-              "RelativeToolTip": "Controllers\\ReservationsController.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAUwCoAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T19:05:18.213Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ReservationService.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Services\\ReservationServices\\ReservationService.cs",
-              "RelativeDocumentMoniker": "Services\\ReservationServices\\ReservationService.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Services\\ReservationServices\\ReservationService.cs",
-              "RelativeToolTip": "Services\\ReservationServices\\ReservationService.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAA9wDEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T19:04:50.899Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "ReservationRepository.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Repositories\\Reservations\\ReservationRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\Reservations\\ReservationRepository.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Repositories\\Reservations\\ReservationRepository.cs",
-              "RelativeToolTip": "Repositories\\Reservations\\ReservationRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T19:03:19.711Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IReservationRepository.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Repositories\\Reservations\\IReservationRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\Reservations\\IReservationRepository.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Repositories\\Reservations\\IReservationRepository.cs",
-              "RelativeToolTip": "Repositories\\Reservations\\IReservationRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T19:02:30.259Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IReservationService.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Services\\ReservationServices\\IReservationService.cs",
-              "RelativeDocumentMoniker": "Services\\ReservationServices\\IReservationService.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Services\\ReservationServices\\IReservationService.cs",
-              "RelativeToolTip": "Services\\ReservationServices\\IReservationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T19:01:04.027Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IServiceRepository.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Repositories\\Services\\IServiceRepository.cs",
-              "RelativeDocumentMoniker": "Repositories\\Services\\IServiceRepository.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Repositories\\Services\\IServiceRepository.cs",
-              "RelativeToolTip": "Repositories\\Services\\IServiceRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T19:00:54.154Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\CategoriesController.cs",
-              "RelativeToolTip": "Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T14:30:13.389Z",
-              "EditorCaption": ""
             }
           ]
         },

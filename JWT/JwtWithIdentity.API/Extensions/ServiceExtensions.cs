@@ -8,24 +8,30 @@ using JwtWithIdentity.API.Repositories.Categories;
 using JwtWithIdentity.API.Repositories.ContactInfos;
 using JwtWithIdentity.API.Repositories.Contacts;
 using JwtWithIdentity.API.Repositories.GenericRepositories;
+using JwtWithIdentity.API.Repositories.Offers;
 using JwtWithIdentity.API.Repositories.Products;
 using JwtWithIdentity.API.Repositories.Reservations;
 using JwtWithIdentity.API.Repositories.Services;
+using JwtWithIdentity.API.Repositories.SocialMedias;
 using JwtWithIdentity.API.Repositories.SpecialOffers;
 using JwtWithIdentity.API.Repositories.Subscribers;
 using JwtWithIdentity.API.Repositories.Testimonials;
+using JwtWithIdentity.API.Repositories.WorkingHours;
 using JwtWithIdentity.API.Services.AboutServices;
 using JwtWithIdentity.API.Services.BannerServices;
 using JwtWithIdentity.API.Services.CategoryServices;
 using JwtWithIdentity.API.Services.ContactInfoServices;
 using JwtWithIdentity.API.Services.ContactServices;
 using JwtWithIdentity.API.Services.JwtServices;
+using JwtWithIdentity.API.Services.OfferServices;
 using JwtWithIdentity.API.Services.ProductServices;
 using JwtWithIdentity.API.Services.ReservationServices;
 using JwtWithIdentity.API.Services.ServiceServices;
+using JwtWithIdentity.API.Services.SocialMediaServices;
 using JwtWithIdentity.API.Services.SpecialOfferServices;
 using JwtWithIdentity.API.Services.SubscriberServices;
 using JwtWithIdentity.API.Services.TestimonialServices;
+using JwtWithIdentity.API.Services.WorkingHourServices;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
@@ -51,6 +57,9 @@ namespace JwtWithIdentity.API.Extensions
             services.AddScoped<ISpecialOfferRepository, SpecialOfferRepository>();
             services.AddScoped<ISubscriberRepository, SubscriberRepository>();
             services.AddScoped<ITestimonialRepository, TestimonialRepository>();
+            services.AddScoped<ISocialMediaRepository, SocialMediaRepository>();
+            services.AddScoped<IWorkingHourRepository, WorkingHourRepository>();
+            services.AddScoped<IOfferRepository, OfferRepository>();
         }
 
         public static void AddApplicationServices(this IServiceCollection services)
@@ -67,6 +76,9 @@ namespace JwtWithIdentity.API.Extensions
             services.AddScoped<ISpecialOfferService, SpecialOfferService>();
             services.AddScoped<ISubscriberService, SubscriberService>();
             services.AddScoped<ITestimonialService, TestimonialService>();
+            services.AddScoped<ISocialMediaService, SocialMediaService>();
+            services.AddScoped<IWorkingHourService, WorkingHourService>();
+            services.AddScoped<IOfferService, OfferService>();
             services.AddScoped<IJwtService, JwtService>();
         }
 

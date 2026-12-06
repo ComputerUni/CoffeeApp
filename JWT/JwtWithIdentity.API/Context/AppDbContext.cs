@@ -17,5 +17,8 @@ namespace JwtWithIdentity.API.Context
         public DbSet<SpecialOffer> SpecialOffers { get; set; }
         public DbSet<Subscriber> Subscribers { get; set; }
         public DbSet<Testimonial> Testimonials { get; set; }
+        public DbSet<WorkingHour> WorkingHours { get; set; }
+        public DbSet<SocialMedia> SocialMedias { get; set; }
+        public DbSet<Offer> Offers { get; set; }
     }
 }
