@@ -370,6 +370,80 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "JwtWithIdentity.API.Controllers.OffersController",
+    "Method": "OfferList",
+    "RelativePath": "api/Offers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.OffersController",
+    "Method": "Create",
+    "RelativePath": "api/Offers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "JwtWithIdentity.API.DTOs.OfferDtos.CreateOfferDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.OffersController",
+    "Method": "Update",
+    "RelativePath": "api/Offers",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "JwtWithIdentity.API.DTOs.OfferDtos.UpdateOfferDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.OffersController",
+    "Method": "GetById",
+    "RelativePath": "api/Offers/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.OffersController",
+    "Method": "Delete",
+    "RelativePath": "api/Offers/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "JwtWithIdentity.API.Controllers.ProductsController",
     "Method": "ProductList",
     "RelativePath": "api/Products",
@@ -645,6 +719,80 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "JwtWithIdentity.API.Controllers.SocialMediasController",
+    "Method": "SocialMediaList",
+    "RelativePath": "api/SocialMedias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.SocialMediasController",
+    "Method": "Create",
+    "RelativePath": "api/SocialMedias",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "JwtWithIdentity.API.DTOs.SocialMediaDtos.CreateSocialMediaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.SocialMediasController",
+    "Method": "Update",
+    "RelativePath": "api/SocialMedias",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "JwtWithIdentity.API.DTOs.SocialMediaDtos.UpdateSocialMediaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.SocialMediasController",
+    "Method": "GetById",
+    "RelativePath": "api/SocialMedias/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.SocialMediasController",
+    "Method": "Delete",
+    "RelativePath": "api/SocialMedias/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "JwtWithIdentity.API.Controllers.SpecialOffersController",
     "Method": "SpecialOfferList",
     "RelativePath": "api/SpecialOffers",
@@ -877,6 +1025,80 @@
       {
         "Name": "model",
         "Type": "JwtWithIdentity.API.DTOs.UserDtos.RegisterUserDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.WorkingHoursController",
+    "Method": "WorkingHourList",
+    "RelativePath": "api/WorkingHours",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.WorkingHoursController",
+    "Method": "Create",
+    "RelativePath": "api/WorkingHours",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "JwtWithIdentity.API.DTOs.WorkingHourDtos.CreateWorkingHourDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.WorkingHoursController",
+    "Method": "Update",
+    "RelativePath": "api/WorkingHours",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "JwtWithIdentity.API.DTOs.WorkingHourDtos.UpdateWorkingHourDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.WorkingHoursController",
+    "Method": "GetById",
+    "RelativePath": "api/WorkingHours/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JwtWithIdentity.API.Controllers.WorkingHoursController",
+    "Method": "Delete",
+    "RelativePath": "api/WorkingHours/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
         "IsRequired": true
       }
     ],

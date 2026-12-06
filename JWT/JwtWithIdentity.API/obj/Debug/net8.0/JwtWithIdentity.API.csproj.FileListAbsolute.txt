@@ -322,3 +322,5 @@ C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\obj\Debug\net8.0\ref\J
 C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\AutoMapper.dll
 C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
 C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\FluentValidation.dll
+C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll

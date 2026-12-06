@@ -1,4 +1,5 @@
 using JwtWithIdentity.API.Extensions;
+using JwtWithIdentity.API.Filters;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -7,6 +8,13 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddInfrastructureServices(builder.Configuration);
 builder.Services.AddRepositoryServices();
 builder.Services.AddApplicationServices();
+
+builder.Services.AddValidationServices();
+
+builder.Services.AddControllers(options =>
+{
+    options.Filters.Add<ValidationFilter>();
+});
 
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
