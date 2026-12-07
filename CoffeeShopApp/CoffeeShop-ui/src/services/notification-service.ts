@@ -40,7 +40,18 @@ export class NotificationService {
   }
 
   handleApiError(err: any, fallbackMessage = 'İşlem sırasında bir hata oluştu.') {
-    const validationErrors = err?.error?.errors;
+    let errorBody = err?.error;
+    if (typeof errorBody === 'string') {
+      try {
+        errorBody = JSON.parse(errorBody);
+      } catch {
+        if (errorBody.trim().length > 0) {
+          this.error(errorBody);
+          return;
+        }
+      }
+    }
+    const validationErrors = errorBody?.errors;
     if (validationErrors && typeof validationErrors === 'object') {
       const messages = Object.values(validationErrors).flat() as string[];
 
@@ -61,23 +72,22 @@ export class NotificationService {
       return;
     }
 
-    if (typeof err?.error === 'string' && err.error.trim().length > 0) {
+    if (typeof errorBody === 'string' && err.error.trim().length > 0) {
       this.error(err.error);
       return;
     }
 
-    if (err?.error?.message) {
+    if (errorBody?.message) {
       this.error(err.error.message);
       return;
     }
 
-    if(err?.status === 401 || err?.status === 403) {
+    if (err?.status === 401 || err?.status === 403) {
       this.error('Bu işlem için yetkiniz bulunmuyor veya oturumunuz sona erdi.');
       return;
     }
 
     this.error(fallbackMessage);
-
   }
 
   confirmDelete(title = 'Emin misiniz ?', text = 'Bu kayıt kalıcı olarak silinecektir!') {

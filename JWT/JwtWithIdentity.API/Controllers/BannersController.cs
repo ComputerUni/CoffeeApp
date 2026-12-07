@@ -1,4 +1,5 @@
 ﻿using JwtWithIdentity.API.DTOs.BannerDtos;
+using JwtWithIdentity.API.Entities;
 using JwtWithIdentity.API.Services.BannerServices;
 using Microsoft.AspNetCore.Mvc;
 
@@ -51,6 +52,8 @@ namespace JwtWithIdentity.API.Controllers
             {
                 return BadRequest("Banner kaydı bulunamadı.");
             }
+
+            await _service.DeleteAsync(banner.Id);
 
             return Ok("Banner kaydı başarıyla silindi.");
         } 

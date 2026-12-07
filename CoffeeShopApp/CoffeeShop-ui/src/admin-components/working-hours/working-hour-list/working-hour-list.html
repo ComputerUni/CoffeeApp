@@ -1,0 +1,48 @@
+<div class="container-fluid pt-4 px-4">
+  <div class="card shadow-sm border-0">
+    <div class="card-header bg-white d-flex justify-content-between align-items-center py-3">
+      <h5 class="mb-0 font-weight-bold" style="color: #33211D;">Çalışma Saatleri Listesi</h5>
+      <a routerLink="/admin/workingHours/create" class="btn btn-primary btn-sm px-3" style="background-color: #DA9F5B; border-color: #DA9F5B;">
+        <i class="fa fa-plus mr-1"></i> Yeni Çalışma Saati Ekle
+      </a>
+    </div>
+
+    <div class="card-body">
+      <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+          <thead class="thead-light">
+            <tr>
+              <th style="width: 60px;">#</th>
+              <th>Günler</th>
+              <th>Saat Aralığı</th>
+              <th class="text-right" style="width: 180px;">İşlemler</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (item of workingHours(); track item.id; let i = $index) {
+              <tr>
+                <td>{{ i + 1 }}</td>
+                <td class="font-weight-bold">{{ item.days }}</td>
+                <td>{{ item.hours }}</td>
+                <td class="text-right">
+                  <a [routerLink]="['/admin/working-hours/update', item.id]" class="btn btn-outline-warning btn-sm mr-2">
+                    <i class="fa fa-edit"></i> Güncelle
+                  </a>
+                  <button (click)="delete(item.id)" class="btn btn-outline-danger btn-sm">
+                    <i class="fa fa-trash"></i> Sil
+                  </button>
+                </td>
+              </tr>
+            } @empty {
+              <tr>
+                <td colspan="4" class="text-center text-muted py-4">
+                  Henüz eklenmiş bir çalışma saati kaydı bulunmuyor.
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>

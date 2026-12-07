@@ -1,0 +1,69 @@
+<div class="container-fluid pt-4 px-4">
+  <div class="card shadow-sm border-0">
+    <div class="card-header bg-white d-flex justify-content-between align-items-center py-3">
+      <h5 class="mb-0 font-weight-bold" style="color: #33211D;">Sosyal Medya Güncelle</h5>
+      <a routerLink="/admin/social-medias" class="btn btn-outline-secondary btn-sm">
+        <i class="fa fa-arrow-left mr-1"></i> Listeye Dön
+      </a>
+    </div>
+
+    <div class="card-body">
+      <form (ngSubmit)="update()">
+        <input type="hidden" name="id" [(ngModel)]="socialMedia.id" />
+
+        <div class="form-group">
+          <label for="name" class="font-weight-bold">Platform Adı</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            class="form-control"
+            [(ngModel)]="socialMedia.name"
+            placeholder="Örn: Instagram"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="icon" class="font-weight-bold">İkon Sınıfı (Font Awesome)</label>
+          <div class="input-group">
+            <div class="input-group-prepend">
+              <span class="input-group-text bg-white">
+                <i [class]="socialMedia.icon || 'fab fa-instagram'" style="color: #DA9F5B;"></i>
+              </span>
+            </div>
+            <input
+              type="text"
+              id="icon"
+              name="icon"
+              class="form-control"
+              [(ngModel)]="socialMedia.icon"
+              placeholder="Örn: fab fa-instagram"
+            />
+          </div>
+          <small class="form-text text-muted">
+            Örnekler: <code>fab fa-instagram</code>, <code>fab fa-facebook-f</code>, <code>fab fa-twitter</code>, <code>fab fa-linkedin-in</code>
+          </small>
+        </div>
+
+        <div class="form-group">
+          <label for="url" class="font-weight-bold">Bağlantı (URL)</label>
+          <input
+            type="url"
+            id="url"
+            name="url"
+            class="form-control"
+            [(ngModel)]="socialMedia.url"
+            placeholder="https://instagram.com/koppeecafe"
+          />
+        </div>
+
+        <div class="mt-4">
+          <button type="submit" class="btn btn-primary px-4" style="background-color: #DA9F5B; border-color: #DA9F5B;">
+            <i class="fa fa-save mr-1"></i> Güncelle
+          </button>
+          <a routerLink="/admin/social-medias" class="btn btn-light border ml-2">İptal</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

@@ -34,6 +34,15 @@ import { ContactInfoCreate } from '../admin-components/contact-infos/contact-inf
 import { ContactInfoUpdate } from '../admin-components/contact-infos/contact-info-update/contact-info-update';
 import { About } from '../ui-components/about/about';
 import { Service } from '../ui-components/service/service';
+import { OfferList } from '../admin-components/offers/offer-list/offer-list';
+import { OfferCreate } from '../admin-components/offers/offer-create/offer-create';
+import { OfferUpdate } from '../admin-components/offers/offer-update/offer-update';
+import { SocialMediaList } from '../admin-components/social-medias/social-media-list/social-media-list';
+import { SocialMediaCreate } from '../admin-components/social-medias/social-media-create/social-media-create';
+import { SocialMediaUpdate } from '../admin-components/social-medias/social-media-update/social-media-update';
+import { WorkingHourList } from '../admin-components/working-hours/working-hour-list/working-hour-list';
+import { WorkingHourCreate } from '../admin-components/working-hours/working-hour-create/working-hour-create';
+import { WorkingHourUpdate } from '../admin-components/working-hours/working-hour-update/working-hour-update';
 
 export const routes: Routes = [
   {
@@ -92,6 +101,18 @@ export const routes: Routes = [
       { path: 'contactInfos/update', component: ContactInfoUpdate },
 
       { path: 'reservations', component: ReservationList },
+
+      { path: 'offers', component: OfferList },
+      { path: 'offers/create', component: OfferCreate },
+      { path: 'offers/update', component: OfferUpdate },
+
+      { path: 'socialMedias', component: SocialMediaList },
+      { path: 'socialMedias/create', component: SocialMediaCreate },
+      { path: 'socialMedias/update', component: SocialMediaUpdate },
+
+      { path: 'workingHours', component: WorkingHourList },
+      { path: 'workingHours/create', component: WorkingHourCreate },
+      { path: 'workingHours/update', component: WorkingHourUpdate },
     ],
   },
 ];

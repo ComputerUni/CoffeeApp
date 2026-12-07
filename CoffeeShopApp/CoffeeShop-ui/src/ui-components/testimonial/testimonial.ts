@@ -1,4 +1,8 @@
-import { Component } from '@angular/core';
+import { Component, effect, inject } from '@angular/core';
+import { TestimonialService } from '../../services/testimonial-service';
+import { toSignal } from '@angular/core/rxjs-interop';
+
+declare var $: any;
 
 @Component({
   imports: [],
@@ -6,4 +10,7 @@ import { Component } from '@angular/core';
   styleUrl: './testimonial.css',
   templateUrl: './testimonial.html',
 })
-export class Testimonial {}
+export class Testimonial {
+  private testimonialService = inject(TestimonialService);
+  testimonials = toSignal(this.testimonialService.getAll());
+}

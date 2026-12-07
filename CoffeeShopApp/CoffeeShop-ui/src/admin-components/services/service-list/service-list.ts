@@ -36,7 +36,7 @@ export class ServiceList implements OnInit {
           },
           error: (err) => {
             console.error(err);
-            this.notify.error('Silme işlemi sırasında bir hata oluştu.');
+            this.notify.handleApiError(err, 'Silme işlemi sırasında bir hata oluştu.');
           },
         });
       }

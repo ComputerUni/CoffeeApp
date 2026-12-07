@@ -1,5 +1,6 @@
 ﻿using JwtWithIdentity.API.DTOs.BannerDtos;
 using JwtWithIdentity.API.DTOs.ServiceDtos;
+using JwtWithIdentity.API.Entities;
 using JwtWithIdentity.API.Services.ServiceServices;
 using Microsoft.AspNetCore.Mvc;
 
@@ -52,6 +53,8 @@ namespace JwtWithIdentity.API.Controllers
             {
                 return BadRequest("Himzet bilgisi bulunamadı.");
             }
+
+            await _service.DeleteAsync(service.Id);
 
             return Ok("Hizmet bilgisi başarıyla silindi.");
         }
