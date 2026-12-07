@@ -28,4 +28,8 @@ export class CategoryService {
   delete(id: number) {
     return this.http.delete(this.baseUrl + id, { responseType: 'text' });
   }
+
+  getWithProducts(){
+    return this.http.get<Category[]>(`${this.baseUrl}with-products`);
+  }
 }

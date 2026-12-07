@@ -41,7 +41,7 @@ namespace JwtWithIdentity.API.Controllers
         {
             var category = await _service.GetByIdAsync(id);
 
-            if(category == null)
+            if (category == null)
             {
                 return BadRequest("Kategori Bulunamadı");
             }
@@ -54,7 +54,7 @@ namespace JwtWithIdentity.API.Controllers
         {
             var category = await _service.GetByIdAsync(id);
 
-            if(category == null)
+            if (category == null)
             {
                 return BadRequest("Kategori Bulunamadı.");
             }
@@ -62,6 +62,14 @@ namespace JwtWithIdentity.API.Controllers
             await _service.DeleteAsync(category.Id);
 
             return Ok("Kategori başarıyla silindi.");
+        }
+
+        [AllowAnonymous]
+        [HttpGet("with-products")]
+        public async Task<IActionResult> GetWithProducts()
+        {
+            var categories = await _service.GetAllWithProductsAsync();
+            return Ok(categories);
         }
 
 

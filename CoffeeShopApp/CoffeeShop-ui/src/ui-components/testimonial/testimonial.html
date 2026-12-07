@@ -1,34 +1,21 @@
 <div class="container-fluid py-5">
   <div class="container">
     <div class="section-title">
-      <h4 class="text-primary text-uppercase" style="letter-spacing: 5px">Müşteri Yorumları</h4>
+      <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Müşteri Yorumları</h4>
       <h1 class="display-4">Müşterilerimiz Ne Diyor?</h1>
     </div>
 
-    <div class="row">
+    <div class="owl-carousel testimonial-carousel">
       @for (item of testimonials(); track item.id ?? $index) {
-        <div class="col-lg-4 col-md-6 mb-4">
-          <div class="testimonial-item bg-white p-4 rounded shadow-sm h-100">
-            <div class="d-flex align-items-center mb-3">
-              <img
-                class="img-fluid rounded-circle"
-                [src]="item.imageUrl"
-                [alt]="item.clientName"
-                style="width: 75px; height: 75px; object-fit: cover;"
-              />
-              <div class="ml-3">
-                <h4 class="mb-1">{{ item.clientName }}</h4>
-                <i class="text-muted">{{ item.profession }}</i>
-              </div>
+        <div class="testimonial-item">
+          <div class="d-flex align-items-center mb-3">
+            <img class="img-fluid" [src]="item.imageUrl" [alt]="item.clientName" />
+            <div class="ml-3">
+              <h4>{{ item.clientName }}</h4>
+              <i>{{ item.profession }}</i>
             </div>
-            <p class="m-0">
-              {{ item.comment }}
-            </p>
           </div>
-        </div>
-      } @empty {
-        <div class="col-12 text-center text-muted py-3">
-          Henüz müşteri yorumu bulunmuyor.
+          <p class="m-0">{{ item.comment }}</p>
         </div>
       }
     </div>

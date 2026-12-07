@@ -2,8 +2,6 @@ import { Component, effect, inject } from '@angular/core';
 import { TestimonialService } from '../../services/testimonial-service';
 import { toSignal } from '@angular/core/rxjs-interop';
 
-declare var $: any;
-
 @Component({
   imports: [],
   selector: 'app-testimonial',
@@ -12,5 +10,5 @@ declare var $: any;
 })
 export class Testimonial {
   private testimonialService = inject(TestimonialService);
-  testimonials = toSignal(this.testimonialService.getAll());
+  testimonials = toSignal(this.testimonialService.getAll(), { initialValue: [] });
 }

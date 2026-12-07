@@ -222,6 +222,16 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "JwtWithIdentity.API.Controllers.CategoriesController",
+    "Method": "GetWithProducts",
+    "RelativePath": "api/Categories/with-products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "JwtWithIdentity.API.Controllers.ContactInfosController",
     "Method": "ContactInfoList",
     "RelativePath": "api/ContactInfos",

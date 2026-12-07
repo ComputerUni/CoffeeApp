@@ -24,6 +24,8 @@ namespace JwtWithIdentity.API.Mappings
             CreateMap<Category, ResultCategoryDto>();
             CreateMap<Category, CreateCategoryDto>().ReverseMap();
             CreateMap<Category, UpdateCategoryDto>().ReverseMap();
+            CreateMap<Category, CategoryWithProductsDto>();
+
 
             CreateMap<About, ResultAboutDto>();
             CreateMap<About, CreateAboutDto>().ReverseMap();

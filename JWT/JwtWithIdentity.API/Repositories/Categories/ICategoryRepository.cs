@@ -5,5 +5,6 @@ namespace JwtWithIdentity.API.Repositories.Categories
 {
     public interface ICategoryRepository : IGenericRepository<Category>
     {
+        Task<List<Category>> GetCategoriesWithProductsAsync();
     }
 }

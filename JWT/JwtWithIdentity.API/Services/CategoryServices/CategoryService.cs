@@ -25,6 +25,12 @@ namespace JwtWithIdentity.API.Services.CategoryServices
             return _mapper.Map<List<ResultCategoryDto>>(categories);
         }
 
+        public async Task<List<CategoryWithProductsDto>> GetAllWithProductsAsync()
+        {
+            var categories = await _repository.GetCategoriesWithProductsAsync();
+            return _mapper.Map<List<CategoryWithProductsDto>>(categories);
+        }
+
         public async Task<UpdateCategoryDto> GetByIdAsync(int id)
         {
             var category = await _repository.GetByIdAsync(id);

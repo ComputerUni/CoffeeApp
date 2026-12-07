@@ -3,16 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\extensions\\validationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:extensions\\validationextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\controllers\\socialmediascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:controllers\\socialmediascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\entities\\workinghour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:entities\\workinghour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -43,40 +35,15 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ValidationExtensions.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Extensions\\ValidationExtensions.cs",
-              "RelativeDocumentMoniker": "Extensions\\ValidationExtensions.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Extensions\\ValidationExtensions.cs",
-              "RelativeToolTip": "Extensions\\ValidationExtensions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAIwD0AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T14:50:49.787Z",
+              "WhenOpened": "2026-12-07T18:02:59.711Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "SocialMediasController.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\SocialMediasController.cs",
-              "RelativeDocumentMoniker": "Controllers\\SocialMediasController.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\SocialMediasController.cs",
-              "RelativeToolTip": "Controllers\\SocialMediasController.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAUwC0AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T11:31:15.274Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "WorkingHour.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Entities\\WorkingHour.cs",
-              "RelativeDocumentMoniker": "Entities\\WorkingHour.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Entities\\WorkingHour.cs",
-              "RelativeToolTip": "Entities\\WorkingHour.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T10:31:00.253Z"
             }
           ]
         },

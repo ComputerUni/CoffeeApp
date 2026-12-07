@@ -10,5 +10,6 @@ namespace JwtWithIdentity.API.Services.CategoryServices
         Task CreateAsync(CreateCategoryDto dto);
         Task UpdateAsync(UpdateCategoryDto dto);
         Task DeleteAsync(int id);
+        Task<List<CategoryWithProductsDto>> GetAllWithProductsAsync();
     }
 }

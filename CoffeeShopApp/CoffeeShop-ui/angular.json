@@ -58,6 +58,7 @@
               "src/styles.css"
             ],
             "scripts": [
+              "node_modules/jquery/dist/jquery.min.js",
               "node_modules/bootstrap/dist/js/bootstrap.bundle.min.js",
               "src/templates/lib/easing/easing.min.js",
               "src/templates/lib/waypoints/waypoints.min.js",
@@ -67,8 +68,7 @@
               "src/templates/lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js",
               "src/templates/mail/jqBootstrapValidation.min.js",
               "src/templates/mail/contact.js",
-              "src/templates/js/main.js",
-              "node_modules/jquery/dist/jquery.min.js"
+              "src/templates/js/main.js"
             ]
           },
           "configurations": {
