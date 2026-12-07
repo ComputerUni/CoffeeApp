@@ -26,7 +26,7 @@ export class BannerCreate {
       },
       error: (err) => {
         console.log(err);
-        this.notify.error('Banner oluşturulurken bir hata oluştu.');
+        this.notify.handleApiError(err, 'Banner oluşturulurken bir hata oluştu.');
       },
     });
   }
