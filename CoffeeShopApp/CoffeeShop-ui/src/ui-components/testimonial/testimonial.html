@@ -1,23 +1,43 @@
 <div class="container-fluid py-5">
   <div class="container">
     <div class="section-title">
-      <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Müşteri Yorumları</h4>
+      <h4 class="text-primary text-uppercase" style="letter-spacing: 5px">Müşteri Yorumları</h4>
       <h1 class="display-4">Müşterilerimiz Ne Diyor?</h1>
     </div>
 
-    <div class="owl-carousel testimonial-carousel">
-      @for (item of testimonials(); track item.id ?? $index) {
-        <div class="testimonial-item">
-          <div class="d-flex align-items-center mb-3">
-            <img class="img-fluid" [src]="item.imageUrl" [alt]="item.clientName" />
-            <div class="ml-3">
-              <h4>{{ item.clientName }}</h4>
-              <i>{{ item.profession }}</i>
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+      <div class="carousel-inner">
+        @for (item of testimonials(); track item.id; let i = $index) {
+          <div class="carousel-item" [class.active]="i === 0">
+            <div class="card border-0 shadow mx-auto" style="max-width: 600px">
+              <div class="card-body p-5">
+                <p class="card-text fst-italic mb-4">"{{ item.comment }}"</p>
+                <div class="d-flex align-items-center">
+                  <img class="rounded-circle me-3"
+                       style="width: 60px; height: 60px; object-fit: cover"
+                       [src]="item.imageUrl"
+                       [alt]="item.clientName" />
+                  <div>
+                    <h5 class="mb-0 fw-bold">{{ item.clientName }}</h5>
+                    <small class="text-muted">{{ item.profession }}</small>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-          <p class="m-0">{{ item.comment }}</p>
-        </div>
-      }
+        }
+      </div>
+
+      <div class="carousel-indicators position-relative mt-4">
+        @for (item of testimonials(); track item.id; let i = $index) {
+          <button type="button"
+                  data-bs-target="#testimonialCarousel"
+                  [attr.data-bs-slide-to]="i"
+                  [class.active]="i === 0">
+          </button>
+        }
+      </div>
     </div>
+
   </div>
 </div>

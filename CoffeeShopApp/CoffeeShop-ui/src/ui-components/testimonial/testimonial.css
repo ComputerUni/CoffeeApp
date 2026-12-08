@@ -1,0 +1,18 @@
+.carousel-indicators button {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #c8a96e;
+  border: none;
+  opacity: 0.4;
+  transition: opacity 0.3s ease;
+}
+
+.carousel-indicators button.active {
+  background-color: #3d1f0d;
+  opacity: 1;
+}
+
+.carousel-item {
+  transition: transform 0.6s ease-in-out;
+}

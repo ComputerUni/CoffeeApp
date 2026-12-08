@@ -1,6 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
-import { Contact } from '../models/contact';
+import { ContactModel } from '../models/contact-model';
 
 @Injectable({
   providedIn: 'root',
@@ -10,19 +10,19 @@ export class ContactService {
   private http = inject(HttpClient);
 
   getAll() {
-    return this.http.get<Contact[]>(this.baseUrl);
+    return this.http.get<ContactModel[]>(this.baseUrl);
   }
 
-  create(model: Contact) {
+  create(model: ContactModel) {
     return this.http.post(this.baseUrl, model, { responseType: 'text' });
   }
 
-  update(model: Contact) {
+  update(model: ContactModel) {
     return this.http.put(this.baseUrl, model, { responseType: 'text' });
   }
 
   getById(id: number) {
-    return this.http.get<Contact>(this.baseUrl + id);
+    return this.http.get<ContactModel>(this.baseUrl + id);
   }
 
   delete(id: number) {

@@ -2,7 +2,7 @@ import { Component, inject, OnInit, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ContactService } from '../../../services/contact-service';
 import { NotificationService } from '../../../services/notification-service';
-import { Contact } from '../../../models/contact';
+import { ContactModel } from '../../../models/contact-model';
 import { DatePipe } from '@angular/common';
 
 @Component({
@@ -14,7 +14,7 @@ import { DatePipe } from '@angular/common';
 export class ContactList implements OnInit {
   private contactService = inject(ContactService);
   private notify = inject(NotificationService);
-  contacts = signal<Contact[]>([]);
+  contacts = signal<ContactModel[]>([]);
 
   ngOnInit(): void {
     this.getContacts();

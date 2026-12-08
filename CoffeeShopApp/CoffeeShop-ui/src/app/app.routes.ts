@@ -43,6 +43,9 @@ import { SocialMediaUpdate } from '../admin-components/social-medias/social-medi
 import { WorkingHourList } from '../admin-components/working-hours/working-hour-list/working-hour-list';
 import { WorkingHourCreate } from '../admin-components/working-hours/working-hour-create/working-hour-create';
 import { WorkingHourUpdate } from '../admin-components/working-hours/working-hour-update/working-hour-update';
+import { Testimonial } from '../ui-components/testimonial/testimonial';
+import { Contact } from '../ui-components/contact/contact';
+import { Reservation } from '../ui-components/reservation/reservation';
 
 export const routes: Routes = [
   {
@@ -54,7 +57,10 @@ export const routes: Routes = [
       { path: 'menu', component: Menu },
       { path: 'about', component: About },
       { path: 'service', component: Service },
+      { path: 'testimonial', component: Testimonial },
+      { path: 'reservation', component: Reservation },
       { path: 'login', component: Login },
+      { path: 'contact', component: Contact },
     ],
   },
 

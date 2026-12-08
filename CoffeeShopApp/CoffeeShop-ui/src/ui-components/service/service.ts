@@ -1,9 +1,10 @@
 import { Component, inject } from '@angular/core';
 import { ServiceService } from '../../services/service-service';
 import { toSignal } from '@angular/core/rxjs-interop';
+import { PageHeader } from '../shared/page-header/page-header';
 
 @Component({
-  imports: [],
+  imports: [PageHeader],
   selector: 'app-service',
   styleUrl: './service.css',
   templateUrl: './service.html',
