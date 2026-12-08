@@ -23,6 +23,7 @@ using JwtWithIdentity.API.Services.CategoryServices;
 using JwtWithIdentity.API.Services.ContactInfoServices;
 using JwtWithIdentity.API.Services.ContactServices;
 using JwtWithIdentity.API.Services.JwtServices;
+using JwtWithIdentity.API.Services.MailServices;
 using JwtWithIdentity.API.Services.OfferServices;
 using JwtWithIdentity.API.Services.ProductServices;
 using JwtWithIdentity.API.Services.ReservationServices;
@@ -32,6 +33,7 @@ using JwtWithIdentity.API.Services.SpecialOfferServices;
 using JwtWithIdentity.API.Services.SubscriberServices;
 using JwtWithIdentity.API.Services.TestimonialServices;
 using JwtWithIdentity.API.Services.WorkingHourServices;
+using JwtWithIdentity.API.Settings;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
@@ -80,6 +82,7 @@ namespace JwtWithIdentity.API.Extensions
             services.AddScoped<IWorkingHourService, WorkingHourService>();
             services.AddScoped<IOfferService, OfferService>();
             services.AddScoped<IJwtService, JwtService>();
+            services.AddScoped<IMailService, MailService>();
         }
 
         public static void AddInfrastructureServices(this IServiceCollection services, IConfiguration configuration)
@@ -98,6 +101,7 @@ namespace JwtWithIdentity.API.Extensions
 
             
             services.Configure<JwtOptions>(configuration.GetSection(nameof(JwtOptions)));
+            services.Configure<MailSettings>(configuration.GetSection(nameof(MailSettings)));
 
             services.AddDbContext<AppDbContext>(options =>
             {

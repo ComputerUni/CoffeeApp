@@ -1,7 +1,7 @@
 import { ReservationStatus } from './../enums/reservation-status';
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
-import { Reservation } from '../models/reservation';
+import { Reservations } from '../models/reservations';
 
 @Injectable({
   providedIn: 'root',
@@ -11,18 +11,18 @@ export class ReservationService {
   private http = inject(HttpClient);
 
   getAll() {
-    return this.http.get<Reservation[]>(this.baseUrl);
+    return this.http.get<Reservations[]>(this.baseUrl);
   }
 
-  create(model: Reservation) {
+  create(model: Reservations) {
     return this.http.post(this.baseUrl, model, { responseType: 'text' });
   }
 
   getById(id: number) {
-    return this.http.get<Reservation>(this.baseUrl + id);
+    return this.http.get<Reservations>(this.baseUrl + id);
   }
 
-  update(model: Reservation) {
+  update(model: Reservations) {
     return this.http.put(this.baseUrl, model, { responseType: 'text' });
   }
 

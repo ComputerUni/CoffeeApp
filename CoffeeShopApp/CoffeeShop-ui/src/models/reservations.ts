@@ -1,6 +1,6 @@
 import { ReservationStatus } from "../enums/reservation-status";
 
-export interface Reservation {
+export interface Reservations {
   id: number,
   name: string,
   email: string,

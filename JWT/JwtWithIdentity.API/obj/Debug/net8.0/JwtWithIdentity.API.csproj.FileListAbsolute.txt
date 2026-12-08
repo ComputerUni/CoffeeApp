@@ -324,3 +324,6 @@ C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\Micro
 C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
 C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\FluentValidation.dll
 C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\FluentValidation.DependencyInjectionExtensions.dll
+C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\MailKit.dll
+C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\MimeKit.Core.dll
+C:\Users\BURHAN\Desktop\CoffeeApp\JWT\JwtWithIdentity.API\bin\Debug\net8.0\System.Formats.Asn1.dll

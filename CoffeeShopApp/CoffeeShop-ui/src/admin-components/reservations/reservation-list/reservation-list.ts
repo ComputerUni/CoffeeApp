@@ -2,7 +2,7 @@ import { Component, inject, OnInit, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ReservationService } from '../../../services/reservation-service';
 import { NotificationService } from '../../../services/notification-service';
-import { Reservation } from '../../../models/reservation';
+import { Reservations } from '../../../models/reservations';
 import { ReservationStatus, ReservationStatusLabel } from '../../../enums/reservation-status';
 
 @Component({
@@ -14,7 +14,7 @@ import { ReservationStatus, ReservationStatusLabel } from '../../../enums/reserv
 export class ReservationList implements OnInit {
   private reservationService = inject(ReservationService);
   private notify = inject(NotificationService);
-  reservations = signal<Reservation[]>([]);
+  reservations = signal<Reservations[]>([]);
   ReservationStatus = ReservationStatus;
   statusLabels = ReservationStatusLabel;
 
