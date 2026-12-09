@@ -38,6 +38,7 @@ namespace JwtWithIdentity.API.Mappings
             CreateMap<Contact, ResultContactDto>();
             CreateMap<Contact, CreateContactDto>().ReverseMap();
             CreateMap<Contact, UpdateContactDto>().ReverseMap();
+            CreateMap<Contact, ReplyContactDto>().ReverseMap();
 
             CreateMap<ContactInfo, ResultContactInfoDto>();
             CreateMap<ContactInfo, CreateContactInfoDto>().ReverseMap();

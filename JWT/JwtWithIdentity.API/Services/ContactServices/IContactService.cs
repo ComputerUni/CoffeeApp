@@ -10,5 +10,6 @@ namespace JwtWithIdentity.API.Services.ContactServices
         Task CreateAsync(CreateContactDto dto);
         Task UpdateAsync(UpdateContactDto dto);
         Task DeleteAsync(int id);
+        Task ReplyAsync(ReplyContactDto dto);
     }
 }

@@ -54,5 +54,12 @@ namespace JwtWithIdentity.API.Controllers
 
             return Ok("İletişim bilgisi başarıyla silindi.");
         }
+
+        [HttpPost("reply")]
+        public async Task<IActionResult> Reply(ReplyContactDto dto)
+        {
+            await _service.ReplyAsync(dto);
+            return Ok("Yanıtınız başarıyla gönderildi.");
+        }
     }
 }
