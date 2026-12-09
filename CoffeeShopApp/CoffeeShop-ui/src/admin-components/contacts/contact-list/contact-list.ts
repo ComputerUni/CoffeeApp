@@ -4,6 +4,7 @@ import { ContactService } from '../../../services/contact-service';
 import { NotificationService } from '../../../services/notification-service';
 import { ContactModel } from '../../../models/contact-model';
 import { DatePipe } from '@angular/common';
+import { ReplyContact } from '../../../models/reply-contact';
 
 @Component({
   imports: [RouterLink, DatePipe],
@@ -15,6 +16,7 @@ export class ContactList implements OnInit {
   private contactService = inject(ContactService);
   private notify = inject(NotificationService);
   contacts = signal<ContactModel[]>([]);
+  reply = {} as ReplyContact;
 
   ngOnInit(): void {
     this.getContacts();
@@ -42,5 +44,31 @@ export class ContactList implements OnInit {
         });
       }
     });
+  }
+
+  openReplyModal(model: ContactModel) {
+    if (model.isReplied) {
+      this.notify.viewReplyModal(model.name, model.subject, model.message, model.adminReply ?? '');
+      return;
+    }
+
+    this.notify.openReplyModal(model.name, model.subject, model.message).then((result) => {
+      const adminReply = result.value?.trim();
+      if (!result.isConfirmed || !adminReply) return;
+
+      this.reply = { id: model.id, adminReply };
+
+      this.contactService.reply(this.reply).subscribe({
+        next: (res) => {
+          this.updateContact(model.id, { isReplied: true, adminReply, repliedAt: new Date() });
+          this.notify.success(res || 'Yanıt başarıyla gönderildi.');
+        },
+        error: (err) => this.notify.handleApiError(err, 'Yanıt gönderilirken bir hata oluştu.'),
+      });
+    });
+  }
+
+  private updateContact(id: number, changes: Partial<ContactModel>) {
+    this.contacts.update((list) => list.map((c) => (c.id === id ? { ...c, ...changes } : c)));
   }
 }

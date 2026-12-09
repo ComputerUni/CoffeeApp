@@ -27,8 +27,9 @@
           <th>Gönderen</th>
           <th>Konu</th>
           <th>Mesaj</th>
-          <th style="width: 170px">Tarih</th>
-          <th class="text-right" style="width: 120px">İşlemler</th>
+          <th style="width: 140px">Durum</th>
+          <th style="width: 160px">Tarih</th>
+          <th class="text-right" style="width: 190px">İşlemler</th>
         </tr>
       </thead>
       <tbody>
@@ -50,15 +51,51 @@
             <td>
               <div
                 class="text-muted small"
-                style="max-width: 320px; white-space: normal; word-break: break-word"
+                style="max-width: 280px; white-space: normal; word-break: break-word"
               >
                 {{ item.message }}
               </div>
+            </td>
+            <td>
+              @if (item.isReplied) {
+                <span
+                  class="badge px-2 py-1 font-weight-semibold"
+                  style="background-color: #e6f4ea; color: #1e7e34"
+                >
+                  <i class="fas fa-check-circle mr-1"></i> Yanıtlandı
+                </span>
+              } @else {
+                <span
+                  class="badge px-2 py-1 font-weight-semibold"
+                  style="background-color: #fff3e2; color: #b7791f"
+                >
+                  <i class="fas fa-clock mr-1"></i> Yanıtlanmadı
+                </span>
+              }
             </td>
             <td class="text-muted small">
               {{ item.createdDate | date: 'dd.MM.yyyy HH:mm' }}
             </td>
             <td class="text-right" style="white-space: nowrap">
+              @if (!item.isReplied) {
+                <button
+                  type="button"
+                  class="btn btn-sm mr-2 font-weight-semibold"
+                  style="background-color: #fff3e2; color: #da9f5b"
+                  (click)="openReplyModal(item)"
+                >
+                  <i class="fas fa-reply mr-1"></i> Yanıtla
+                </button>
+              } @else {
+                <button
+                  type="button"
+                  class="btn btn-sm mr-2 font-weight-semibold"
+                  style="background-color: #f4f1ed; color: #6c584c"
+                  (click)="openReplyModal(item)"
+                >
+                  <i class="fas fa-eye mr-1"></i> Yanıtı Gör
+                </button>
+              }
               <button type="button" class="btn btn-soft-danger" (click)="delete(item.id)">
                 <i class="fas fa-trash-alt mr-1"></i> Sil
               </button>
@@ -66,7 +103,7 @@
           </tr>
         } @empty {
           <tr>
-            <td colspan="6" class="text-center py-5 text-muted">Henüz gelen mesaj bulunmuyor.</td>
+            <td colspan="7" class="text-center py-5 text-muted">Henüz gelen mesaj bulunmuyor.</td>
           </tr>
         }
       </tbody>

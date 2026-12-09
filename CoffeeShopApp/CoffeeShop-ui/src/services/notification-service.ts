@@ -102,4 +102,53 @@ export class NotificationService {
       cancelButtonText: 'Vazgeç',
     });
   }
+
+  openReplyModal(senderName: string, subject: string, message: string) {
+    return Swal.fire({
+      title: `${senderName} - Yanıtla`,
+      html: `
+        <div style="text-align: left; font-size: 13px; color: #33211D; background: #FFFDFB; border: 1px solid #F2ECE4; border-radius: 8px; padding: 12px; margin-bottom: 12px;">
+          <div style="font-weight: 600; color: #DA9F5B; margin-bottom: 4px;">Konu: ${subject}</div>
+          <div style="white-space: pre-wrap;">${message}</div>
+        </div>
+      `,
+      input: 'textarea',
+      inputPlaceholder: 'Yanıtınızı buraya yazın...',
+      inputAttributes: {
+        rows: '4',
+        style: 'font-size: 14px; border-color: #DA9F5B;',
+      },
+      showCancelButton: true,
+      confirmButtonColor: '#DA9F5B',
+      cancelButtonColor: '#33211D',
+      confirmButtonText: 'Yanıtı Gönder',
+      cancelButtonText: 'Vazgeç',
+      inputValidator: (value) => {
+        if (!value || value.trim().length < 3) {
+          return 'Lütfen en az 3 karakterlik bir yanıt yazın.';
+        }
+        return null;
+      },
+    });
+  }
+
+  viewReplyModal(senderName: string, subject: string, message: string, adminReply: string) {
+    return Swal.fire({
+      title: `${senderName} - Mesaj Detayı`,
+      html: `
+        <div style="text-align: left; font-size: 13px; color: #33211D;">
+          <div style="background: #FFFDFB; border: 1px solid #F2ECE4; border-radius: 8px; padding: 12px; margin-bottom: 12px;">
+            <div style="font-weight: 600; color: #DA9F5B; margin-bottom: 4px;">Müşteri Mesajı (${subject})</div>
+            <div style="white-space: pre-wrap;">${message}</div>
+          </div>
+          <div style="background: #F4F1ED; border-left: 4px solid #DA9F5B; border-radius: 6px; padding: 12px;">
+            <div style="font-weight: 600; color: #241714; margin-bottom: 4px;">Verilen Yanıt</div>
+            <div style="white-space: pre-wrap;">${adminReply}</div>
+          </div>
+        </div>
+      `,
+      confirmButtonColor: '#DA9F5B',
+      confirmButtonText: 'Kapat',
+    });
+  }
 }

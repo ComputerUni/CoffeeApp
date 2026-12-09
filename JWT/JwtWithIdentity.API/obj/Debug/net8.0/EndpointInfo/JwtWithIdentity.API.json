@@ -587,6 +587,37 @@
         }
       }
     },
+    "/api/Contacts/reply": {
+      "post": {
+        "tags": [
+          "Contacts"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReplyContactDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReplyContactDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReplyContactDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Offers": {
       "get": {
         "tags": [
@@ -2048,6 +2079,9 @@
           "email": {
             "type": "string",
             "nullable": true
+          },
+          "isSpecialOffer": {
+            "type": "boolean"
           }
         },
         "additionalProperties": false
@@ -2122,6 +2156,20 @@
             "nullable": true
           },
           "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ReplyContactDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "adminReply": {
             "type": "string",
             "nullable": true
           }

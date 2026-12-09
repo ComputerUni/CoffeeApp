@@ -1,6 +1,7 @@
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { ContactModel } from '../models/contact-model';
+import { ReplyContact } from '../models/reply-contact';
 
 @Injectable({
   providedIn: 'root',
@@ -27,5 +28,9 @@ export class ContactService {
 
   delete(id: number) {
     return this.http.delete(this.baseUrl + id, { responseType: 'text' });
+  }
+
+  reply(model: ReplyContact) {
+    return this.http.post(`${this.baseUrl}reply`, model, { responseType: 'text' });
   }
 }

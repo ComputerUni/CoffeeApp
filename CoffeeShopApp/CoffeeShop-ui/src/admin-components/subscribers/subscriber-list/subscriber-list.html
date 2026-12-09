@@ -25,7 +25,8 @@
         <tr>
           <th style="width: 60px">#</th>
           <th>E-Posta Adresi</th>
-          <th style="width: 220px">Abone Olma Tarihi</th>
+          <th style="width: 190px">Abonelik Türü</th>
+          <th style="width: 200px">Abone Olma Tarihi</th>
           <th class="text-right" style="width: 140px">İşlemler</th>
         </tr>
       </thead>
@@ -35,6 +36,23 @@
             <td class="text-muted font-weight-semibold">{{ $index + 1 }}</td>
             <td class="font-weight-semibold" style="color: #241714">
               <i class="fas fa-envelope mr-2" style="color: #da9f5b"></i>{{ item.email }}
+            </td>
+            <td>
+              @if (item.isSpecialOffer) {
+                <span
+                  class="badge px-2 py-1 font-weight-semibold"
+                  style="background-color: #fff3e2; color: #da9f5b"
+                >
+                  <i class="fas fa-tag mr-1"></i> %50 Pazar Teklifi
+                </span>
+              } @else {
+                <span
+                  class="badge px-2 py-1 font-weight-semibold"
+                  style="background-color: #f4f1ed; color: #6c584c"
+                >
+                  <i class="fas fa-newspaper mr-1"></i> Genel Bülten
+                </span>
+              }
             </td>
             <td class="text-muted">
               {{ item.subscribedDate | date: 'dd.MM.yyyy HH:mm' }}
@@ -47,7 +65,7 @@
           </tr>
         } @empty {
           <tr>
-            <td colspan="4" class="text-center py-5 text-muted">
+            <td colspan="5" class="text-center py-5 text-muted">
               Henüz kayıtlı bülten abonesi bulunmuyor.
             </td>
           </tr>

@@ -25,27 +25,31 @@
       <h4 class="text-white text-uppercase mb-4" style="letter-spacing: 3px">Çalışma Saatleri</h4>
       <div>
         @for (item of workingHours(); track item.id) {
-          <h6 class="text-white text-uppercase">{{item.days}}</h6>
-          <p>{{item.hours}}</p>
+          <h6 class="text-white text-uppercase">{{ item.days }}</h6>
+          <p>{{ item.hours }}</p>
         }
       </div>
     </div>
     <div class="col-lg-3 col-md-6 mb-5">
       <h4 class="text-white text-uppercase mb-4" style="letter-spacing: 3px">Bülten</h4>
       <p>Fırsatları kaçırmamak için bültenimize abone olun.</p>
-      <div class="w-100">
+      <form class="w-100" (ngSubmit)="create()">
         <div class="input-group">
           <input
-            type="text"
+            type="email"
             class="form-control border-light"
             style="padding: 25px"
+            name="email"
+            [(ngModel)]="subscriber.email"
             placeholder="Emailiniz"
           />
           <div class="input-group-append">
-            <button class="btn btn-primary font-weight-bold px-3">Bültene Abone Ol</button>
+            <button type="submit" class="btn btn-primary font-weight-bold px-3">
+              Bültene Abone Ol
+            </button>
           </div>
         </div>
-      </div>
+      </form>
     </div>
   </div>
   <div

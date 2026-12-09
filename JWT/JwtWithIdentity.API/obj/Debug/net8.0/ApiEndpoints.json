@@ -380,6 +380,22 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "JwtWithIdentity.API.Controllers.ContactsController",
+    "Method": "Reply",
+    "RelativePath": "api/Contacts/reply",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "JwtWithIdentity.API.DTOs.ContactDtos.ReplyContactDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "JwtWithIdentity.API.Controllers.OffersController",
     "Method": "OfferList",
     "RelativePath": "api/Offers",

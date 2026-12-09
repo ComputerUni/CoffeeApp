@@ -3,32 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\services\\contactservices\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:services\\contactservices\\contactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\dtos\\contactdtos\\replycontactdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:dtos\\contactdtos\\replycontactdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\entities\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:entities\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\services\\contactservices\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:services\\contactservices\\icontactservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|c:\\users\\burhan\\desktop\\coffeeapp\\jwt\\jwtwithidentity.api\\dtos\\contactdtos\\resultcontactdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9F632BB-27BE-06CD-F98F-4F5C2A8D4D4E}|JwtWithIdentity.API.csproj|solutionrelative:dtos\\contactdtos\\resultcontactdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +14,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 629,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -58,93 +34,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "ContactsController.cs",
               "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\ContactsController.cs",
               "RelativeDocumentMoniker": "Controllers\\ContactsController.cs",
               "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Controllers\\ContactsController.cs",
               "RelativeToolTip": "Controllers\\ContactsController.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAwwDoAAABDAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:48:31.104Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ContactService.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Services\\ContactServices\\ContactService.cs",
-              "RelativeDocumentMoniker": "Services\\ContactServices\\ContactService.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Services\\ContactServices\\ContactService.cs",
-              "RelativeToolTip": "Services\\ContactServices\\ContactService.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAwwCYAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:43:20.249Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IContactService.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Services\\ContactServices\\IContactService.cs",
-              "RelativeDocumentMoniker": "Services\\ContactServices\\IContactService.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Services\\ContactServices\\IContactService.cs",
-              "RelativeToolTip": "Services\\ContactServices\\IContactService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:43:04.722Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MappingProfile.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Mappings\\MappingProfile.cs",
-              "RelativeDocumentMoniker": "Mappings\\MappingProfile.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Mappings\\MappingProfile.cs",
-              "RelativeToolTip": "Mappings\\MappingProfile.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAgwCUAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:42:32.939Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ReplyContactDto.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\DTOs\\ContactDtos\\ReplyContactDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\ContactDtos\\ReplyContactDto.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\DTOs\\ContactDtos\\ReplyContactDto.cs",
-              "RelativeToolTip": "DTOs\\ContactDtos\\ReplyContactDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:42:18.73Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ResultContactDto.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\DTOs\\ContactDtos\\ResultContactDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\ContactDtos\\ResultContactDto.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\DTOs\\ContactDtos\\ResultContactDto.cs",
-              "RelativeToolTip": "DTOs\\ContactDtos\\ResultContactDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:41:18.711Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Contact.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Entities\\Contact.cs",
-              "RelativeDocumentMoniker": "Entities\\Contact.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\CoffeeApp\\JWT\\JwtWithIdentity.API\\Entities\\Contact.cs",
-              "RelativeToolTip": "Entities\\Contact.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T10:38:11.007Z",
+              "WhenOpened": "2026-12-09T12:28:31.611Z",
               "EditorCaption": ""
             }
           ]
