@@ -252,3 +252,86 @@ button.btn-soft-danger:hover {
   box-shadow: 0 10px 25px rgba(36, 23, 20, 0.12) !important;
   border-radius: 10px !important;
 }
+
+
+.koppee-error-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at center, #FFFBF2 0%, #F3E5D0 100%);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.koppee-error-code {
+  font-size: clamp(6rem, 15vw, 11rem);
+  font-weight: 900;
+  color: #33211D;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  user-select: none;
+}
+
+.digit-float-up {
+  display: inline-block;
+  animation: floatUpDown 3.2s ease-in-out infinite;
+}
+
+.digit-float-down {
+  display: inline-block;
+  animation: floatDownUp 3.2s ease-in-out infinite;
+}
+
+.coffee-cup-center {
+  width: clamp(90px, 13vw, 150px);
+  height: clamp(90px, 13vw, 150px);
+  animation: cupGentleSway 3.5s ease-in-out infinite;
+  filter: drop-shadow(0 15px 25px rgba(51, 33, 29, 0.2));
+}
+
+.steam-line {
+  animation: steamRise 2.4s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.steam-line-2 {
+  animation-delay: 0.8s;
+}
+
+.steam-line-3 {
+  animation-delay: 1.6s;
+}
+
+.koppee-bg-bean {
+  position: absolute;
+  font-size: 14rem;
+  color: rgba(218, 159, 91, 0.08);
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes floatUpDown {
+  0%, 100% { transform: translateY(-14px); }
+  50% { transform: translateY(14px); }
+}
+
+@keyframes floatDownUp {
+  0%, 100% { transform: translateY(14px); }
+  50% { transform: translateY(-14px); }
+}
+
+@keyframes cupGentleSway {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-10px) rotate(3deg); }
+}
+
+@keyframes steamRise {
+  0% { opacity: 0; transform: translateY(6px) scaleY(0.8); }
+  50% { opacity: 0.85; transform: translateY(-6px) scaleY(1.1); }
+  100% { opacity: 0; transform: translateY(-16px) scaleY(0.9); }
+}

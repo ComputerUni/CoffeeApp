@@ -17,7 +17,7 @@ import { Reservations } from '../../models/reservations';
 export class Reservation {
   private specialOfferService = inject(SpecialOfferService);
   specialOffers = toSignal(this.specialOfferService.getAll());
-  specialOffer = computed(() => this.specialOffers()[0]);
+  specialOffer = computed(() => this.specialOffers()?.[0]);
   private reservationService = inject(ReservationService);
   private notify = inject(NotificationService);
   private router = inject(Router);

@@ -1,0 +1,55 @@
+.koppee-input-group .input-group-text,
+.koppee-input-group .form-control {
+  border-color: #e2d5c3;
+  color: #33211D;
+  transition: all 0.25s ease;
+}
+
+.koppee-input-group .form-control::placeholder {
+  color: #a69685;
+  font-size: 0.92rem;
+}
+
+.koppee-input-group:focus-within .input-group-text,
+.koppee-input-group:focus-within .form-control {
+  border-color: #DA9F5B;
+  box-shadow: none;
+}
+
+.koppee-input-group:focus-within {
+  box-shadow: 0 4px 16px rgba(218, 159, 91, 0.18);
+}
+
+.koppee-submit-btn {
+  background-color: #33211D;
+  border-color: #33211D;
+  color: #FFFBF2;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+}
+
+.koppee-submit-btn:hover:not(:disabled) {
+  background-color: #DA9F5B;
+  border-color: #DA9F5B;
+  color: #33211D;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(51, 33, 29, 0.18);
+}
+
+.koppee-submit-btn:disabled {
+  background-color: #6b5853;
+  border-color: #6b5853;
+  color: #e6dcd5;
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.koppee-back-link {
+  color: #33211D;
+  font-size: 0.9rem;
+  transition: color 0.25s ease;
+}
+
+.koppee-back-link:hover {
+  color: #DA9F5B;
+}

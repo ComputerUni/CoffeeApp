@@ -46,6 +46,9 @@ import { WorkingHourUpdate } from '../admin-components/working-hours/working-hou
 import { Testimonial } from '../ui-components/testimonial/testimonial';
 import { Contact } from '../ui-components/contact/contact';
 import { Reservation } from '../ui-components/reservation/reservation';
+import { Error401 } from '../error-pages/error-401/error-401';
+import { Error403 } from '../error-pages/error-403/error-403';
+import { Error404 } from '../error-pages/error-404/error-404';
 
 export const routes: Routes = [
   {
@@ -59,7 +62,6 @@ export const routes: Routes = [
       { path: 'service', component: Service },
       { path: 'testimonial', component: Testimonial },
       { path: 'reservation', component: Reservation },
-      { path: 'login', component: Login },
       { path: 'contact', component: Contact },
     ],
   },
@@ -121,4 +123,9 @@ export const routes: Routes = [
       { path: 'workingHours/update', component: WorkingHourUpdate },
     ],
   },
+
+  { path: 'login', component: Login },
+  { path: '401', component: Error401 },
+  { path: '403', component: Error403 },
+  { path: '**', component: Error404 },
 ];

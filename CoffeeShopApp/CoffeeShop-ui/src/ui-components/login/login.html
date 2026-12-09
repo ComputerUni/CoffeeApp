@@ -1,36 +1,150 @@
-<h1>Giriş Yap</h1>
+<div class="container-fluid p-0 min-vh-100 d-flex overflow-hidden">
+  <div class="row no-gutters flex-grow-1 w-100 m-0">
 
-<div class="container mt-4">
-  <div class="row justify-content-center">
-    <div class="col-lg-8">
-      <form (submit)="login()" class="border p-4 rounded mt-4">
-        @if (errorMessage) {
-          <span class="mt-3 text-danger">{{errorMessage}}</span>
-        }
-        <div class="mt-3">
-          <label>Kullanıcı Adı veya Email</label>
-          <input
-            type="text"
-            name="userNameOrEmail"
-            class="form-control mb-3"
-            [(ngModel)]="userLogin.userNameOrEmail"
-            required
-          />
+    <div class="col-lg-7 d-none d-lg-flex flex-column justify-content-between p-5 position-relative overflow-hidden"
+         style="background: linear-gradient(145deg, #241613 0%, #3B2621 55%, #2C1B17 100%);">
+
+      <div class="position-absolute rounded-circle"
+           style="width: 520px; height: 520px; border: 1px solid rgba(218, 159, 91, 0.12); top: -140px; right: -140px;"></div>
+      <div class="position-absolute rounded-circle"
+           style="width: 360px; height: 360px; border: 1px solid rgba(218, 159, 91, 0.18); bottom: -90px; left: -90px;"></div>
+      <i class="fas fa-mug-hot position-absolute"
+         style="font-size: 22rem; color: rgba(218, 159, 91, 0.04); bottom: -40px; right: -20px; transform: rotate(-12deg);"></i>
+
+      <div class="position-relative" style="z-index: 2;">
+        <a routerLink="/" class="d-inline-flex align-items-center text-decoration-none">
+          <div class="d-flex align-items-center justify-content-center rounded-circle mr-3"
+               style="width: 48px; height: 48px; background-color: rgba(218, 159, 91, 0.15); border: 1px solid #DA9F5B;">
+            <i class="fas fa-coffee" style="color: #DA9F5B; font-size: 1.2rem;"></i>
+          </div>
+          <span class="h3 font-weight-bold text-uppercase m-0 text-white" style="letter-spacing: 4px;">KOPPEE</span>
+        </a>
+      </div>
+
+      <div class="position-relative my-auto py-5" style="z-index: 2; max-width: 540px;">
+        <span class="text-uppercase font-weight-bold d-block mb-3"
+              style="color: #DA9F5B; letter-spacing: 4px; font-size: 0.85rem;">
+          Taze Kavrulmuş Deneyim
+        </span>
+        <h1 class="display-4 font-weight-bold text-white mb-4" style="line-height: 1.2;">
+          Her Yudumda <span style="color: #DA9F5B;">Özel</span> Bir Hikaye.
+        </h1>
+        <p class="lead text-light mb-5" style="opacity: 0.78; font-weight: 300; line-height: 1.8;">
+          Menü içeriklerini, özel kampanyaları, müşteri rezervasyonlarını ve kafe operasyonlarını tek merkezden kolayca yönetin.
+        </p>
+
+        <div class="d-flex flex-wrap" style="gap: 24px;">
+          <div class="d-flex align-items-center">
+            <i class="fas fa-check-circle mr-2" style="color: #DA9F5B;"></i>
+            <span class="text-white-50 small">Menü & Ürün Yönetimi</span>
+          </div>
+          <div class="d-flex align-items-center">
+            <i class="fas fa-check-circle mr-2" style="color: #DA9F5B;"></i>
+            <span class="text-white-50 small">Anlık Rezervasyon Takibi</span>
+          </div>
+          <div class="d-flex align-items-center">
+            <i class="fas fa-check-circle mr-2" style="color: #DA9F5B;"></i>
+            <span class="text-white-50 small">Güvenli Yetkilendirme</span>
+          </div>
         </div>
-        <div class="mt-3">
-          <label>Şifre</label>
-          <input
-            type="password"
-            name="password"
-            class="form-control mb-3"
-            [(ngModel)]="userLogin.password"
-            required
-          />
-        </div>
-        <div class="mt-3">
-          <button class="btn btn-outline-secondary">Giriş Yap</button>
-        </div>
-      </form>
+      </div>
+
+      <div class="position-relative d-flex justify-content-between align-items-center text-white-50 small" style="z-index: 2;">
+        <span>© Koppee Coffee House — Yönetim & Üye Portalı</span>
+        <span style="color: #DA9F5B;">Since 1950</span>
+      </div>
     </div>
+
+    <div class="col-lg-5 col-12 d-flex flex-column justify-content-between p-4 p-sm-5"
+         style="background-color: #FFFBF2;">
+
+      <div class="d-flex justify-content-between align-items-center">
+        <a routerLink="/" class="d-lg-none font-weight-bold text-uppercase text-decoration-none"
+           style="color: #33211D; letter-spacing: 3px;">
+          <i class="fas fa-coffee mr-2" style="color: #DA9F5B;"></i>KOPPEE
+        </a>
+        <a routerLink="/" class="ml-auto font-weight-bold text-decoration-none d-inline-flex align-items-center koppee-back-link">
+          <i class="fas fa-arrow-left mr-2"></i> Ana Sayfaya Dön
+        </a>
+      </div>
+
+      <div class="mx-auto w-100 my-auto py-4" style="max-width: 430px;">
+        <div class="mb-4">
+          <span class="text-uppercase font-weight-bold d-block mb-2"
+                style="color: #DA9F5B; letter-spacing: 3px; font-size: 0.8rem;">
+            Hoş Geldiniz
+          </span>
+          <h2 class="font-weight-bold mb-2" style="color: #33211D; font-size: 2.1rem;">Hesabınıza Giriş Yapın</h2>
+          <p class="text-muted mb-0">Devam etmek için kullanıcı bilgilerinizi girin.</p>
+        </div>
+
+        @if (errorMessage) {
+          <div class="alert alert-danger d-flex align-items-center py-3 px-3 mb-4 rounded-0" role="alert"
+               style="background-color: #fdecea; border-left: 4px solid #dc3545; border-top: 0; border-right: 0; border-bottom: 0; color: #842029;">
+            <i class="fas fa-exclamation-circle mr-2"></i>
+            <span>{{ errorMessage }}</span>
+          </div>
+        }
+
+        <form (ngSubmit)="login()" #loginForm="ngForm">
+          <div class="form-group mb-4">
+            <label class="small text-uppercase font-weight-bold mb-2" style="color: #33211D; letter-spacing: 1px;">
+              Kullanıcı Adı veya E-Posta
+            </label>
+            <div class="input-group koppee-input-group">
+              <div class="input-group-prepend">
+                <span class="input-group-text bg-white border-right-0 px-3">
+                  <i class="fas fa-user" style="color: #DA9F5B;"></i>
+                </span>
+              </div>
+              <input
+                type="text"
+                name="userNameOrEmail"
+                class="form-control bg-white border-left-0 py-4"
+                placeholder="Kullanıcı adınız veya e-posta adresiniz"
+                [(ngModel)]="userLogin.userNameOrEmail"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-group mb-4">
+            <label class="small text-uppercase font-weight-bold mb-2" style="color: #33211D; letter-spacing: 1px;">
+              Şifre
+            </label>
+            <div class="input-group koppee-input-group">
+              <div class="input-group-prepend">
+                <span class="input-group-text bg-white border-right-0 px-3">
+                  <i class="fas fa-lock" style="color: #DA9F5B;"></i>
+                </span>
+              </div>
+              <input
+                type="password"
+                name="password"
+                class="form-control bg-white border-left-0 py-4"
+                placeholder="Şifreniz"
+                [(ngModel)]="userLogin.password"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="mt-4 pt-2">
+            <button
+              type="submit"
+              [disabled]="loginForm.invalid"
+              class="btn btn-block font-weight-bold py-3 text-uppercase koppee-submit-btn"
+            >
+              Giriş Yap <i class="fas fa-arrow-right ml-2"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <div class="text-center text-muted small">
+        Yetkili personel ve kayıtlı kullanıcı girişi
+      </div>
+    </div>
+
   </div>
 </div>

@@ -1,9 +1,8 @@
-import { JwtPayload } from './../../node_modules/jwt-decode/build/cjs/index.d';
 import { HttpClient } from '@angular/common/http';
-import { inject, Injectable, Service } from '@angular/core';
+import { inject, Injectable } from '@angular/core';
 import { UserLogin } from '../models/userLogin';
 import { LoginResponse } from '../models/login-response';
-import { jwtDecode } from 'jwt-decode';
+import { jwtDecode, JwtPayload } from 'jwt-decode';
 import { Router } from '@angular/router';
 
 @Injectable({
