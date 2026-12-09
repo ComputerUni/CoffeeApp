@@ -1,13 +1,16 @@
 ﻿using JwtWithIdentity.API.DTOs.ProductDtos;
 using JwtWithIdentity.API.Services.ProductServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class ProductsController(IProductService _service) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> ProductList()
         {
@@ -51,6 +54,8 @@ namespace JwtWithIdentity.API.Controllers
             {
                 return BadRequest("Ürün bilgisi bulunamadı.");
             }
+
+            await _service.DeleteAsync(product.Id);
 
             return Ok("Ürün kaydı başarıyla silindi.");
         }

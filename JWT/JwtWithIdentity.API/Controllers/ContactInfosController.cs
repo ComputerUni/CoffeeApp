@@ -1,13 +1,16 @@
 ﻿using JwtWithIdentity.API.DTOs.ContactInfoDtos;
 using JwtWithIdentity.API.Services.ContactInfoServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class ContactInfosController(IContactInfoService _service) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> ContactInfoList()
         {

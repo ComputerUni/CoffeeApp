@@ -1,12 +1,14 @@
 import { JwtPayload } from './../../node_modules/jwt-decode/build/cjs/index.d';
 import { HttpClient } from '@angular/common/http';
-import { inject, Service } from '@angular/core';
+import { inject, Injectable, Service } from '@angular/core';
 import { UserLogin } from '../models/userLogin';
 import { LoginResponse } from '../models/login-response';
 import { jwtDecode } from 'jwt-decode';
 import { Router } from '@angular/router';
 
-@Service()
+@Injectable({
+  providedIn: 'root',
+})
 export class AuthService {
   private http = inject(HttpClient);
   private router = inject(Router);
@@ -28,6 +30,18 @@ export class AuthService {
       return true;
     }
     return false;
+  }
+
+  isAdmin(): boolean {
+    const token = localStorage.getItem('token');
+    if (!token) return false;
+    try {
+      const decoded: JwtPayload = jwtDecode(token);
+      const role = decoded['http://schemas.microsoft.com/ws/2008/06/identity/claims/role'];
+      return Array.isArray(role) ? role.includes('Admin') : role === 'Admin';
+    } catch {
+      return false;
+    }
   }
 
   logout() {

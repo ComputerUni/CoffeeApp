@@ -1,13 +1,16 @@
 ﻿using JwtWithIdentity.API.DTOs.WorkingHourDtos;
 using JwtWithIdentity.API.Services.WorkingHourServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class WorkingHoursController(IWorkingHourService _service) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> WorkingHourList()
         {

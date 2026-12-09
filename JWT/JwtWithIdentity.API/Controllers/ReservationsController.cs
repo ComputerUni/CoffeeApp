@@ -1,13 +1,14 @@
 ﻿using JwtWithIdentity.API.DTOs.ReservationDtos;
 using JwtWithIdentity.API.Enums;
 using JwtWithIdentity.API.Services.ReservationServices;
-using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class ReservationsController(IReservationService _service) : ControllerBase
     {
         [HttpGet]
@@ -17,6 +18,7 @@ namespace JwtWithIdentity.API.Controllers
             return Ok(reservations);
         }
 
+        [AllowAnonymous]
         [HttpPost]
         public async Task<IActionResult> Create(CreateReservationDto dto)
         {

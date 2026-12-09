@@ -1,11 +1,13 @@
 ﻿using JwtWithIdentity.API.DTOs.SubscriberDtos;
 using JwtWithIdentity.API.Services.SubscriberServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class SubscribersController(ISubscriberService _service) : ControllerBase
     {
         [HttpGet]
@@ -15,6 +17,7 @@ namespace JwtWithIdentity.API.Controllers
             return Ok(subscribers);
         }
 
+        [AllowAnonymous]
         [HttpPost]
         public async Task<IActionResult> Create(CreateSubscriberDto dto)
         {

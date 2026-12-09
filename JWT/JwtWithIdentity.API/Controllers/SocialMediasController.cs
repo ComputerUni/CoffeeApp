@@ -1,13 +1,16 @@
 ﻿using JwtWithIdentity.API.DTOs.SocialMediaDtos;
 using JwtWithIdentity.API.Services.SocialMediaServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class SocialMediasController(ISocialMediaService _service) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> SocialMediaList()
         {

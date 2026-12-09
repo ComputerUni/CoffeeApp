@@ -1,13 +1,16 @@
 ﻿using JwtWithIdentity.API.DTOs.TestimonialDtos;
 using JwtWithIdentity.API.Services.TestimonialServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class TestimonialsController(ITestimonialService _service) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> TestimonialList()
         {

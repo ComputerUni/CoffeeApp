@@ -1,13 +1,16 @@
 ﻿using JwtWithIdentity.API.DTOs.AboutDtos;
 using JwtWithIdentity.API.Services.AboutServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class AboutsController(IAboutService _aboutService) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> AboutList()
         {
@@ -33,7 +36,7 @@ namespace JwtWithIdentity.API.Controllers
         public async Task<IActionResult> GetById(int id)
         {
             var about = await _aboutService.GetByIdAsync(id);
-            if(about == null)
+            if (about == null)
             {
                 return BadRequest("Hakkımda Bilgisi Bulunamadı.");
             }

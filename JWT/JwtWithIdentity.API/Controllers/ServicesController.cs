@@ -1,15 +1,16 @@
-﻿using JwtWithIdentity.API.DTOs.BannerDtos;
-using JwtWithIdentity.API.DTOs.ServiceDtos;
-using JwtWithIdentity.API.Entities;
+﻿using JwtWithIdentity.API.DTOs.ServiceDtos;
 using JwtWithIdentity.API.Services.ServiceServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class ServicesController(IServiceService _service) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> ServiceList()
         {

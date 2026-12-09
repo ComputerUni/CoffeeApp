@@ -1,17 +1,13 @@
-﻿using JwtWithIdentity.API.Context;
-using JwtWithIdentity.API.DTOs.CategoryDtos;
-using JwtWithIdentity.API.Entities;
+﻿using JwtWithIdentity.API.DTOs.CategoryDtos;
 using JwtWithIdentity.API.Services.CategoryServices;
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    [Authorize]
+    [Authorize(Roles = "Admin")]
     public class CategoriesController(ICategoryService _service) : ControllerBase
     {
         [AllowAnonymous]

@@ -1,7 +1,6 @@
 ﻿using JwtWithIdentity.API.DTOs.RoleDtos;
 using JwtWithIdentity.API.Entities;
 using Microsoft.AspNetCore.Authorization;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 
@@ -9,7 +8,7 @@ namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    [Authorize]
+    [Authorize(Roles = "Admin")]
     public class RolesController(RoleManager<AppRole> _roleManager, UserManager<AppUser> _userManager) : ControllerBase
     {
 

@@ -1,11 +1,13 @@
 ﻿using JwtWithIdentity.API.DTOs.ContactDtos;
 using JwtWithIdentity.API.Services.ContactServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class ContactsController(IContactService _service) : ControllerBase
     {
         [HttpGet]
@@ -15,6 +17,7 @@ namespace JwtWithIdentity.API.Controllers
             return Ok(contacts);
         }
 
+        [AllowAnonymous]
         [HttpPost]
         public async Task<IActionResult> Create(CreateContactDto dto)
         {
@@ -51,6 +54,8 @@ namespace JwtWithIdentity.API.Controllers
             {
                 return BadRequest("İletişim bilgisi bulunamadı.");
             }
+
+            await _service.DeleteAsync(contact.Id);
 
             return Ok("İletişim bilgisi başarıyla silindi.");
         }

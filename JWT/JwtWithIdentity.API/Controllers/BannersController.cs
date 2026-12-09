@@ -1,14 +1,16 @@
 ﻿using JwtWithIdentity.API.DTOs.BannerDtos;
-using JwtWithIdentity.API.Entities;
 using JwtWithIdentity.API.Services.BannerServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class BannersController(IBannerService _service) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> BannerList()
         {

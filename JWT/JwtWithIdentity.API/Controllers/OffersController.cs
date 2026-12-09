@@ -1,13 +1,16 @@
 ﻿using JwtWithIdentity.API.DTOs.OfferDtos;
 using JwtWithIdentity.API.Services.OfferServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class OffersController(IOfferService _service) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> OfferList()
         {

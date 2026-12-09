@@ -1,15 +1,16 @@
-﻿using JwtWithIdentity.API.DTOs.ReservationDtos;
-using JwtWithIdentity.API.DTOs.SpecialOfferDtos;
+﻿using JwtWithIdentity.API.DTOs.SpecialOfferDtos;
 using JwtWithIdentity.API.Services.SpecialOfferServices;
-using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class SpecialOffersController(ISpecialOfferService _service) : ControllerBase
     {
+        [AllowAnonymous]
         [HttpGet]
         public async Task<IActionResult> SpecialOfferList()
         {
