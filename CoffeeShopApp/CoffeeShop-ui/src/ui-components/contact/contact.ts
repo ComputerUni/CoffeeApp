@@ -41,7 +41,7 @@ export class Contact {
       },
       error: (err) => {
         console.log(err);
-        this.notify.error('İletiniz gönderilirken bir hata oluştu.');
+        this.notify.handleApiError(err, 'İletiniz gönderilirken bir hata oluştu.');
       },
     });
   }

@@ -2,6 +2,7 @@
 using JwtWithIdentity.API.Entities;
 using JwtWithIdentity.API.Options;
 using JwtWithIdentity.API.Services.JwtServices;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
@@ -10,6 +11,7 @@ namespace JwtWithIdentity.API.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize(Roles = "Admin")]
     public class UsersController(UserManager<AppUser> _userManager, IJwtService _jwtService, IOptions<JwtOptions> jwtOptions) : ControllerBase
     {
         private readonly JwtOptions _jwtOptions = jwtOptions.Value;
@@ -34,6 +36,8 @@ namespace JwtWithIdentity.API.Controllers
             return Ok("Kullanıcı Kaydı Başarılı Oldu.");
         }
 
+
+        [AllowAnonymous]
         [HttpPost("login")]
         public async Task<IActionResult> Login(LoginUserDto model)
         {

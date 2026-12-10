@@ -25,10 +25,17 @@ export class AuthService {
 
   isLoggedIn() {
     const token = localStorage.getItem('token');
-    if (token) {
+    if (!token) return false;
+    try {
+      const { exp } = jwtDecode(token);
+      if (exp && exp * 1000 < Date.now()) {
+        this.logout();
+        return false;
+      }
       return true;
+    } catch {
+      return false;
     }
-    return false;
   }
 
   isAdmin(): boolean {
