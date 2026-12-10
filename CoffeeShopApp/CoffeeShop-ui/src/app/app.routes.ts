@@ -49,6 +49,7 @@ import { Reservation } from '../ui-components/reservation/reservation';
 import { Error401 } from '../error-pages/error-401/error-401';
 import { Error403 } from '../error-pages/error-403/error-403';
 import { Error404 } from '../error-pages/error-404/error-404';
+import { Dashboards } from '../admin-components/dashboards/dashboards';
 
 export const routes: Routes = [
   {
@@ -121,6 +122,8 @@ export const routes: Routes = [
       { path: 'workingHours', component: WorkingHourList },
       { path: 'workingHours/create', component: WorkingHourCreate },
       { path: 'workingHours/update', component: WorkingHourUpdate },
+
+      { path: 'dashboard', component: Dashboards },
     ],
   },
 

@@ -1,0 +1,268 @@
+<div class="koppee-dashboard">
+  <div class="dashboard-header d-flex flex-wrap justify-content-between align-items-center mb-4">
+    <div class="mb-2 mb-md-0">
+      <div class="d-flex align-items-center">
+        <span class="header-dot mr-2"></span>
+        <span class="header-eyebrow">KOPPEE YÖNETİM MERKEZİ</span>
+      </div>
+      <h2 class="dashboard-title mb-1">Yönetim Paneli Özeti</h2>
+      <p class="dashboard-subtitle mb-0">Menü, rezervasyon ve müşteri etkileşimlerinin anlık durumu</p>
+    </div>
+
+    <div class="d-flex flex-wrap">
+      <a routerLink="/admin/products" class="btn koppee-btn-primary mr-2 mb-2">
+        <i class="fas fa-plus mr-2"></i>Yeni Ürün
+      </a>
+      <a routerLink="/admin/categories" class="btn koppee-btn-secondary mr-2 mb-2">
+        <i class="fas fa-tags mr-2"></i>Kategoriler
+      </a>
+      <a routerLink="/admin/reservations" class="btn koppee-btn-secondary mb-2">
+        <i class="fas fa-calendar-check mr-2"></i>Rezervasyonlar
+      </a>
+    </div>
+  </div>
+
+  <div class="kpi-grid mb-4">
+    <div class="kpi-card">
+      <div class="kpi-top">
+        <div class="kpi-icon"><i class="fas fa-mug-hot"></i></div>
+        <span class="kpi-tag">Menü</span>
+      </div>
+      <div class="kpi-value">{{ dashboard()?.totalProductCount ?? 0 }}</div>
+      <div class="kpi-label">Toplam Ürün</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-top">
+        <div class="kpi-icon"><i class="fas fa-layer-group"></i></div>
+        <span class="kpi-tag">Grup</span>
+      </div>
+      <div class="kpi-value">{{ dashboard()?.totalCategoryCount ?? 0 }}</div>
+      <div class="kpi-label">Kategoriler</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-top">
+        <div class="kpi-icon"><i class="fas fa-calendar-alt"></i></div>
+        <span class="kpi-tag">Masa</span>
+      </div>
+      <div class="kpi-value">{{ dashboard()?.totalReservationCount ?? 0 }}</div>
+      <div class="kpi-label">Rezervasyonlar</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-top">
+        <div class="kpi-icon"><i class="fas fa-envelope"></i></div>
+        <span class="kpi-tag">Gelen</span>
+      </div>
+      <div class="kpi-value">{{ dashboard()?.totalContactCount ?? 0 }}</div>
+      <div class="kpi-label">İletişim Mesajı</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-top">
+        <div class="kpi-icon"><i class="fas fa-users"></i></div>
+        <span class="kpi-tag">Bülten</span>
+      </div>
+      <div class="kpi-value">{{ dashboard()?.totalSubscriberCount ?? 0 }}</div>
+      <div class="kpi-label">Abone Sayısı</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-top">
+        <div class="kpi-icon"><i class="fas fa-comment-dots"></i></div>
+        <span class="kpi-tag">Puan</span>
+      </div>
+      <div class="kpi-value">{{ dashboard()?.totalTestimonialCount ?? 0 }}</div>
+      <div class="kpi-label">Müşteri Yorumu</div>
+    </div>
+  </div>
+
+  <div class="highlight-grid mb-4">
+    <div class="highlight-card">
+      <div class="highlight-content">
+        <span class="highlight-label">ORTALAMA ÜRÜN FİYATI</span>
+        <div class="highlight-value">
+          ₺{{ (dashboard()?.averageProductPrice ?? 0).toFixed(2) }}
+        </div>
+        <span class="highlight-sub">Tüm aktif menü ortalaması</span>
+      </div>
+      <div class="highlight-icon"><i class="fas fa-chart-line"></i></div>
+    </div>
+
+    <div class="highlight-card">
+      <div class="highlight-content">
+        <span class="highlight-label">EN PAHALI ÜRÜN</span>
+        <div class="highlight-value text-truncate">
+          {{ dashboard()?.mostExpensiveProductName || '-' }}
+        </div>
+        <span class="highlight-sub">Menünün en yüksek fiyatlı ürünü</span>
+      </div>
+      <div class="highlight-icon"><i class="fas fa-crown"></i></div>
+    </div>
+
+    <div class="highlight-card">
+      <div class="highlight-content">
+        <span class="highlight-label">EN UYGUN ÜRÜN</span>
+        <div class="highlight-value text-truncate">
+          {{ dashboard()?.cheapestProductName || '-' }}
+        </div>
+        <span class="highlight-sub">Menünün başlangıç fiyatlı ürünü</span>
+      </div>
+      <div class="highlight-icon"><i class="fas fa-tag"></i></div>
+    </div>
+  </div>
+
+  <div class="row mb-4">
+    <div class="col-lg-7 mb-4 mb-lg-0">
+      <div class="table-card h-100">
+        <div class="table-card-header d-flex justify-content-between align-items-center">
+          <div>
+            <h5 class="table-card-title mb-0">Son Rezervasyonlar</h5>
+            <small class="text-muted">En son oluşturulan 5 masa talebi</small>
+          </div>
+          <a routerLink="/admin/reservations" class="koppee-link">
+            Tümünü Gör <i class="fas fa-arrow-right ml-1"></i>
+          </a>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table koppee-table mb-0">
+            <thead>
+              <tr>
+                <th>Müşteri</th>
+                <th>E-Posta</th>
+                <th>Tarih</th>
+                <th class="text-right">Kişi</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (item of dashboard()?.lastReservations ?? []; track $index) {
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <div class="avatar-circle mr-2">
+                        {{ item.name?.charAt(0)?.toUpperCase() || 'M' }}
+                      </div>
+                      <span class="font-weight-bold text-dark">{{ item.name }}</span>
+                    </div>
+                  </td>
+                  <td class="text-muted">{{ item.email }}</td>
+                  <td>
+                    <span class="date-pill">
+                      <i class="far fa-calendar mr-1"></i>
+                     {{ item.reservationDate?.toString()?.split('T')[0] }}
+                    </span>
+                  </td>
+                  <td class="text-right">
+                    <span class="koppee-badge">{{ item.personCount || 1 }} Kişi</span>
+                  </td>
+                </tr>
+              } @empty {
+                <tr>
+                  <td colspan="4" class="text-center text-muted py-4">
+                    Henüz rezervasyon kaydı bulunmuyor.
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-5">
+      <div class="table-card h-100">
+        <div class="table-card-header d-flex justify-content-between align-items-center">
+          <div>
+            <h5 class="table-card-title mb-0">Son Eklenen Ürünler</h5>
+            <small class="text-muted">Menüye eklenen son lezzetler</small>
+          </div>
+          <a routerLink="/admin/products" class="koppee-link">
+            Menüye Git <i class="fas fa-arrow-right ml-1"></i>
+          </a>
+        </div>
+
+        <div class="table-responsive">
+          <table class="table koppee-table mb-0">
+            <thead>
+              <tr>
+                <th>Ürün</th>
+                <th class="text-right">Fiyat</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (product of dashboard()?.lastProducts ?? []; track $index) {
+                <tr>
+                  <td>
+                    <div class="d-flex align-items-center">
+                      <img
+                        [src]="product.imageUrl || 'img/menu-1.jpg'"
+                        [alt]="product.name"
+                        class="product-thumb mr-3"
+                      />
+                      <span class="font-weight-bold text-dark">{{ product.name }}</span>
+                    </div>
+                  </td>
+                  <td class="text-right">
+                    <span class="price-pill">₺{{ product.price }}</span>
+                  </td>
+                </tr>
+              } @empty {
+                <tr>
+                  <td colspan="2" class="text-center text-muted py-4">
+                    Henüz ürün eklenmemiş.
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="table-card">
+    <div class="table-card-header d-flex justify-content-between align-items-center">
+      <div>
+        <h5 class="table-card-title mb-0">Son Gelen Mesajlar</h5>
+        <small class="text-muted">İletişim formundan gelen son geri bildirimler</small>
+      </div>
+      <a routerLink="/admin/contacts" class="koppee-link">
+        Mesajlara Git <i class="fas fa-arrow-right ml-1"></i>
+      </a>
+    </div>
+
+    <div class="table-responsive">
+      <table class="table koppee-table mb-0">
+        <thead>
+          <tr>
+            <th>Gönderen</th>
+            <th>E-Posta</th>
+            <th>Konu</th>
+            <th>Mesaj Özeti</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (contact of dashboard()?.lastContacts ?? []; track $index) {
+            <tr>
+              <td class="font-weight-bold text-dark">{{ contact.name }}</td>
+              <td class="text-muted">{{ contact.email }}</td>
+              <td><span class="subject-pill">{{ contact.subject }}</span></td>
+              <td class="text-muted text-truncate" style="max-width: 340px;">
+                {{ contact.message }}
+              </td>
+            </tr>
+          } @empty {
+            <tr>
+              <td colspan="4" class="text-center text-muted py-4">
+                Gelen iletişim mesajı bulunmuyor.
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+

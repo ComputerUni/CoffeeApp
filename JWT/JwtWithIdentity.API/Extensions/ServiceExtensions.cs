@@ -7,6 +7,7 @@ using JwtWithIdentity.API.Repositories.Banners;
 using JwtWithIdentity.API.Repositories.Categories;
 using JwtWithIdentity.API.Repositories.ContactInfos;
 using JwtWithIdentity.API.Repositories.Contacts;
+using JwtWithIdentity.API.Repositories.Dashboards;
 using JwtWithIdentity.API.Repositories.GenericRepositories;
 using JwtWithIdentity.API.Repositories.Offers;
 using JwtWithIdentity.API.Repositories.Products;
@@ -22,6 +23,7 @@ using JwtWithIdentity.API.Services.BannerServices;
 using JwtWithIdentity.API.Services.CategoryServices;
 using JwtWithIdentity.API.Services.ContactInfoServices;
 using JwtWithIdentity.API.Services.ContactServices;
+using JwtWithIdentity.API.Services.DashboardServices;
 using JwtWithIdentity.API.Services.JwtServices;
 using JwtWithIdentity.API.Services.MailServices;
 using JwtWithIdentity.API.Services.OfferServices;
@@ -62,6 +64,7 @@ namespace JwtWithIdentity.API.Extensions
             services.AddScoped<ISocialMediaRepository, SocialMediaRepository>();
             services.AddScoped<IWorkingHourRepository, WorkingHourRepository>();
             services.AddScoped<IOfferRepository, OfferRepository>();
+            services.AddScoped<IDashboardRepository, DashboardRepository>();
         }
 
         public static void AddApplicationServices(this IServiceCollection services)
@@ -81,6 +84,7 @@ namespace JwtWithIdentity.API.Extensions
             services.AddScoped<ISocialMediaService, SocialMediaService>();
             services.AddScoped<IWorkingHourService, WorkingHourService>();
             services.AddScoped<IOfferService, OfferService>();
+            services.AddScoped<IDashboardService, DashboardService>();
             services.AddScoped<IJwtService, JwtService>();
             services.AddScoped<IMailService, MailService>();
         }

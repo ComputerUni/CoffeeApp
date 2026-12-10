@@ -1,0 +1,336 @@
+.koppee-dashboard {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  color: #2c1d1a;
+}
+
+/* Üst Başlık */
+.header-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #da9f5b;
+  display: inline-block;
+}
+
+.header-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #b87b35;
+}
+
+.dashboard-title {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #241714;
+  letter-spacing: -0.02em;
+}
+
+.dashboard-subtitle {
+  font-size: 0.9rem;
+  color: #7c6f6a;
+}
+
+/* Butonlar */
+.koppee-btn-primary {
+  background: linear-gradient(135deg, #33211d 0%, #4a302a 100%);
+  color: #fffbf2;
+  border: none;
+  border-radius: 10px;
+  padding: 0.5rem 1.05rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(51, 33, 29, 0.18);
+  transition: all 0.2s ease;
+}
+
+.koppee-btn-primary:hover {
+  background: linear-gradient(135deg, #da9f5b 0%, #c68840 100%);
+  color: #241714;
+  transform: translateY(-1px);
+}
+
+.koppee-btn-secondary {
+  background-color: #ffffff;
+  color: #33211d;
+  border: 1px solid #e6dcd1;
+  border-radius: 10px;
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.koppee-btn-secondary:hover {
+  background-color: #faf4ec;
+  border-color: #da9f5b;
+  color: #241714;
+}
+
+/* 6'lı KPI Grid (Sağa Taşmayı Tamamen Önler) */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 1rem;
+}
+
+.kpi-card {
+  background: #ffffff;
+  border: 1px solid #efe6dc;
+  border-radius: 16px;
+  padding: 1.15rem 1.25rem;
+  box-shadow: 0 6px 18px rgba(36, 23, 20, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.kpi-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #da9f5b, #33211d);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(36, 23, 20, 0.08);
+  border-color: #e2cfb8;
+}
+
+.kpi-card:hover::after {
+  opacity: 1;
+}
+
+.kpi-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.85rem;
+}
+
+.kpi-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(218, 159, 91, 0.22), rgba(218, 159, 91, 0.08));
+  color: #33211d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.kpi-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9b8c85;
+  background-color: #faf6f0;
+  padding: 0.2rem 0.55rem;
+  border-radius: 20px;
+}
+
+.kpi-value {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #241714;
+  line-height: 1.1;
+  margin-bottom: 0.25rem;
+}
+
+.kpi-label {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: #7c6f6a;
+}
+
+/* 3'lü Vurgu Kartları (Koyu Espresso Tema) */
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.highlight-card {
+  background: linear-gradient(135deg, #241714 0%, #3a2520 100%);
+  border-radius: 16px;
+  padding: 1.35rem 1.5rem;
+  color: #fffbf2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 10px 24px rgba(36, 23, 20, 0.16);
+  border: 1px solid rgba(218, 159, 91, 0.25);
+  min-width: 0;
+}
+
+.highlight-content {
+  min-width: 0;
+  padding-right: 0.75rem;
+}
+
+.highlight-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #da9f5b;
+  margin-bottom: 0.35rem;
+}
+
+.highlight-value {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.2rem;
+}
+
+.highlight-sub {
+  font-size: 0.76rem;
+  color: rgba(255, 251, 242, 0.62);
+}
+
+.highlight-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: rgba(218, 159, 91, 0.16);
+  border: 1px solid rgba(218, 159, 91, 0.3);
+  color: #da9f5b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+/* Tablo Kartları */
+.table-card {
+  background: #ffffff;
+  border: 1px solid #efe6dc;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(36, 23, 20, 0.04);
+  overflow: hidden;
+}
+
+.table-card-header {
+  padding: 1.15rem 1.4rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f2ebe3;
+}
+
+.table-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #241714;
+}
+
+.koppee-link {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #b87b35;
+  text-decoration: none;
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+  background-color: #faf4ec;
+  transition: all 0.2s ease;
+}
+
+.koppee-link:hover {
+  background-color: #da9f5b;
+  color: #241714;
+  text-decoration: none;
+}
+
+.koppee-table thead th {
+  background-color: #faf6f0;
+  color: #6b5b54;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-top: none;
+  border-bottom: 1px solid #efe6dc;
+  padding: 0.8rem 1.25rem;
+}
+
+.koppee-table tbody td {
+  padding: 0.9rem 1.25rem;
+  vertical-align: middle;
+  border-top: 1px solid #f5efe8;
+  font-size: 0.88rem;
+}
+
+.koppee-table tbody tr:hover {
+  background-color: #fcf9f5;
+}
+
+/* Küçük Görsel ve Rozetler */
+.product-thumb {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  max-width: 44px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid #eadfd2;
+}
+
+.avatar-circle {
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  border-radius: 50%;
+  background: #33211d;
+  color: #da9f5b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.koppee-badge {
+  background-color: rgba(218, 159, 91, 0.2);
+  color: #33211d;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 20px;
+}
+
+.price-pill {
+  background-color: #241714;
+  color: #da9f5b;
+  font-weight: 700;
+  font-size: 0.82rem;
+  padding: 0.32rem 0.7rem;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.date-pill {
+  font-size: 0.82rem;
+  color: #5c4e48;
+  background-color: #faf6f0;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+}
+
+.subject-pill {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #33211d;
+  background-color: #f5ede3;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+}
