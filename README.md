@@ -768,25 +768,22 @@ Response:
 #### **1. Anasayfa (Home)**
 ![Carousel](./screenshots/carousel.png)
 
-- **Slider/Carousel:** Kampanya görselleri dönen banner
-- **Kategoriler Vitrin:** Popüler kategoriler
-- **Öne Çıkan Ürünler:** En çok satılan ürünler
-- **Müşteri Yorumları:** Yıldız puanı ile testimonials
-- **Özel Teklifler:** Zaman sınırlı indirimler
-- **Email Abone:** Newsletter forma
+- **Slider/Carousel**
+- **Kategoriler Vitrin** 
+- **Öne Çıkan Ürünler** 
+- **Müşteri Yorumları** 
+- **Özel Teklifler** 
+- **Email Abone** 
 
 #### **2. Menü/Ürünler (Menu)**
 ![Menü](./screenshots/menu.png)
 
-- Kategori filtrelemesi
 - Ürün detayları (fiyat, açıklama, resim)
-- Sepete ekleme (gelecek sürümde)
 
 #### **3. Ürünler Sayfası**
 ![Ürünler](./screenshots/products.png)
 
 - Tüm ürünleri listeleme
-- Kategori başına filtreleme
 - Resimleri ile ürün gösterimi
 
 #### **4. Hizmetler (Services)**
@@ -800,7 +797,6 @@ Response:
 
 - Mağaza hikayesi
 - Misyon ve vizyonu
-- Kurucu bilgisi
 
 #### **6. Rezervasyon (Reservation)**
 ![Rezervasyonlar](./screenshots/reservations.png)
@@ -808,6 +804,7 @@ Response:
 - Tarih seçimi
 - Saat seçimi
 - Kişi sayısı
+- Ekstra not yazma(opsiyonel)
 - Form doğrulama
 - Başarı/Hata mesajları
 
